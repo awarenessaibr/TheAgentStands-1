@@ -14,6 +14,7 @@ import {
 import crypto from 'crypto';
 import { renderReel } from './render';
 import { catalogForClient, cleanFx } from './stagefx';
+import { ingestThemeHtml, loadTranslationTasks, updateTranslationTask, deleteTranslationTask } from './ingest';
 
 const app = express();
 app.use(cors({ origin: 'http://localhost:5173', credentials: true }));
@@ -64,6 +65,31 @@ app.get('/api/themes/:theme/:language/reels', (req, res) => {
   } catch (e) {
     res.status(500).json({ error: 'Failed to parse reels data', details: String(e) });
   }
+});
+
+app.post('/api/themes/ingest', (req, res) => {
+  try {
+    const { html, themeName, lang } = req.body || {};
+    const result = ingestThemeHtml({ html, themeName, lang });
+    res.status(201).json(result);
+  } catch (e) {
+    res.status(400).json({ error: e instanceof Error ? e.message : String(e) });
+  }
+});
+
+app.get('/api/translation-tasks', (_req, res) => {
+  res.json(loadTranslationTasks());
+});
+
+app.patch('/api/translation-tasks/:id', (req, res) => {
+  const updated = updateTranslationTask(P(req.params.id), req.body || {});
+  if (!updated) return res.status(404).json({ error: 'Task not found' });
+  res.json(updated);
+});
+
+app.delete('/api/translation-tasks/:id', (req, res) => {
+  if (!deleteTranslationTask(P(req.params.id))) return res.status(404).json({ error: 'Task not found' });
+  res.json({ ok: true });
 });
 
 /* ---------------------------------------------------------------- narrations */
@@ -251,7 +277,8 @@ app.get('/api/reels/:id/player', (req, res) => {
     ensureCues(r);
     const mode = req.query.mode === 'capture' ? 'capture' : 'preview';
     const engine = req.query.engine === '1';
-    res.set('Cache-Control', 'no-store').type('html').send(buildPlayerHtml(r, mode, { engine }));
+    const format = typeof req.query.format === 'string' ? req.query.format : undefined;
+    res.set('Cache-Control', 'no-store').type('html').send(buildPlayerHtml(r, mode, { engine, format }));
   } catch (e) {
     res.status(500).send(String(e));
   }

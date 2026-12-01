@@ -341,12 +341,12 @@ export function removeReel(id: string) {
 const R_RE = /const R\s*=\s*(\[[\s\S]*?\]);/;
 
 // Helper to sanitize theme/language names for filesystem safety
-// Allow alphanumeric, spaces, hyphens, apostrophes, periods, parentheses, commas
-const SAFE_NAME = /^[\w\s\-'(),.]+$/;
+// Allow Unicode letters, spaces, and punctuation (including em-dash/en-dash), while blocking path separators and control chars
+const SAFE_NAME = /^[^\x00-\x1f\\/:*?"<>|]+$/;
 
 function sanitizeComponent(name: string): string {
-  // Replace any potentially dangerous characters (keep commas, periods, parentheses)
-  return name.replace(/[^\w\s\-'(),.]/g, '');
+  // Strip path separators, control chars, and parent-dir traversal while preserving Unicode punctuation like em-dash
+  return path.basename(name.trim()).replace(/[\x00-\x1f\\/:*?"<>|]/g, '').replace(/\.\./g, '');
 }
 
 export function listThemes(): string[] {
@@ -532,7 +532,16 @@ const PREVIEW_JS = (urls: (string | null)[]) => `
 
 export interface PlayerOptions {
   engine?: boolean;
+  format?: string;
 }
+
+const FORMAT_RATIOS: Record<string, string> = {
+  A: '1080 / 1080',
+  B: '1080 / 1350',
+  C: '1920 / 1080',
+  D: '1080 / 1920',
+  E: '1200 / 628',
+};
 
 export function buildPlayerHtml(
   reel: Reel,
@@ -560,7 +569,11 @@ export function buildPlayerHtml(
     })),
   };
   html = html.replace(R_RE, () => `const R=${jsonForScript([entry])};`);
-  html = html.replace('</head>', () => `<style>${BASE_CSS}${mode === 'capture' ? CAPTURE_CSS : ''}</style></head>`);
+  const formatRatio = opts.format ? FORMAT_RATIOS[opts.format] : undefined;
+  const formatCss = formatRatio && mode === 'preview'
+    ? `html,body{margin:0!important;padding:0!important;min-height:100%!important;height:100%!important;overflow:hidden!important;background:#000!important}.stage{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;aspect-ratio:${formatRatio}!important;border-radius:0!important;box-shadow:none!important;margin:0!important}`
+    : '';
+  html = html.replace('</head>', () => `<style>${BASE_CSS}${mode === 'capture' ? CAPTURE_CSS : ''}${formatCss}</style></head>`);
 
   const fxScript = stageFxScript(reel.lines.map((l) => l.fx), mode);
   if (fxScript) html = /<\/body>/i.test(html) ? html.replace(/<\/body>/i, () => fxScript + '</body>') : html + fxScript;

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "tt_mwwgmfup3a41",
+    "createdAt": 1795631483329,
+    "updatedAt": 1795631483329,
+    "status": "pending",
+    "theme": "The Rota of Maybe — Zero-hours reforms, hospitality edition",
+    "sourceLang": "en",
+    "sourceFile": "The Rota of Maybe — Zero-hours reforms, hospitality edition - en.html",
+    "reelCount": 5,
+    "reels": [
+      {
+        "title": "Law Now, Numbers Later",
+        "hook": "It’s law. It just isn’t anything yet.",
+        "lineCount": 3
+      },
+      {
+        "title": "Offer Reflecting Regular Hours",
+        "hook": "“Regular hours.” How regular is regular?",
+        "lineCount": 3
+      },
+      {
+        "title": "Reasonable Notice. Reasonable?",
+        "hook": "Reasonable notice: the most flexible word in the law.",
+        "lineCount": 3
+      },
+      {
+        "title": "The Cancelled Shift",
+        "hook": "Cancelled Thursday. Cancelled Friday. Cancelled Saturday.",
+        "lineCount": 3
+      },
+      {
+        "title": "No Business, No Jobs",
+        "hook": "No business, no jobs. No security, no staff.",
+        "lineCount": 3
+      }
+    ],
+    "existingLanguages": [
+      "en"
+    ],
+    "missingLanguages": [
+      {
+        "lang": "de",
+        "targetFile": "The Rota of Maybe — Zero-hours reforms, hospitality edition - de.html",
+        "status": "pending"
+      },
+      {
+        "lang": "es",
+        "targetFile": "The Rota of Maybe — Zero-hours reforms, hospitality edition - es.html",
+        "status": "pending"
+      },
+      {
+        "lang": "fr",
+        "targetFile": "The Rota of Maybe — Zero-hours reforms, hospitality edition - fr.html",
+        "status": "pending"
+      },
+      {
+        "lang": "it",
+        "targetFile": "The Rota of Maybe — Zero-hours reforms, hospitality edition - it.html",
+        "status": "pending"
+      },
+      {
+        "lang": "pl",
+        "targetFile": "The Rota of Maybe — Zero-hours reforms, hospitality edition - pl.html",
+        "status": "pending"
+      },
+      {
+        "lang": "pt-BR",
+        "targetFile": "The Rota of Maybe — Zero-hours reforms, hospitality edition - pt-BR.html",
+        "status": "pending"
+      },
+      {
+        "lang": "sr-Latn",
+        "targetFile": "The Rota of Maybe — Zero-hours reforms, hospitality edition - sr-Latn.html",
+        "status": "pending"
+      },
+      {
+        "lang": "th",
+        "targetFile": "The Rota of Maybe — Zero-hours reforms, hospitality edition - th.html",
+        "status": "pending"
+      }
+    ]
+  }
+]

@@ -41,7 +41,7 @@
     "updatedAt": 1795515156013,
     "cues": [
       {
-        "id": "cue_mww513vh_cr",
+        "id": "cue_mx172w7b_1tr",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -51,7 +51,7 @@
         "value": "up"
       },
       {
-        "id": "cue_mww513vh_cs",
+        "id": "cue_mx172w7b_1ts",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -104,7 +104,7 @@
     "updatedAt": 1795517722510,
     "cues": [
       {
-        "id": "cue_mww513vh_ct",
+        "id": "cue_mx172w7b_1tt",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -161,7 +161,7 @@
     "updatedAt": 1795517746420,
     "cues": [
       {
-        "id": "cue_mww513vh_cu",
+        "id": "cue_mx172w7b_1tu",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -171,7 +171,7 @@
         "value": "up"
       },
       {
-        "id": "cue_mww513vh_cv",
+        "id": "cue_mx172w7b_1tv",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -225,7 +225,7 @@
     "updatedAt": 1795519488327,
     "cues": [
       {
-        "id": "cue_mww513vh_cw",
+        "id": "cue_mx172w7b_1tw",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -235,7 +235,7 @@
         "value": "up"
       },
       {
-        "id": "cue_mww513vh_cx",
+        "id": "cue_mx172w7b_1tx",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -325,7 +325,7 @@
     "updatedAt": 1795611846537,
     "cues": [
       {
-        "id": "cue_mww513vh_cy",
+        "id": "cue_mx172w7b_1ty",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -335,7 +335,7 @@
         "value": "flat"
       },
       {
-        "id": "cue_mww513vh_cz",
+        "id": "cue_mx172w7b_1tz",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -345,7 +345,7 @@
         "value": "up"
       },
       {
-        "id": "cue_mww513vh_d0",
+        "id": "cue_mx172w7b_1u0",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -398,7 +398,7 @@
     "updatedAt": 1795580818115,
     "cues": [
       {
-        "id": "cue_mww513vh_d1",
+        "id": "cue_mx172w7b_1u1",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -408,7 +408,7 @@
         "value": "up"
       },
       {
-        "id": "cue_mww513vh_d2",
+        "id": "cue_mx172w7b_1u2",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -461,7 +461,7 @@
     "updatedAt": 1795597733264,
     "cues": [
       {
-        "id": "cue_mww513vh_d3",
+        "id": "cue_mx172w7b_1u3",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -471,7 +471,7 @@
         "value": "up"
       },
       {
-        "id": "cue_mww513vh_d4",
+        "id": "cue_mx172w7b_1u4",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -530,7 +530,7 @@
     "updatedAt": 1795598049749,
     "cues": [
       {
-        "id": "cue_mww513vh_d5",
+        "id": "cue_mx172w7b_1u5",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -581,7 +581,7 @@
     "updatedAt": 1795598310765,
     "cues": [
       {
-        "id": "cue_mww513vh_d6",
+        "id": "cue_mx172w7b_1u6",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -591,7 +591,7 @@
         "value": "up"
       },
       {
-        "id": "cue_mww513vh_d7",
+        "id": "cue_mx172w7b_1u7",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -643,7 +643,7 @@
     "updatedAt": 1795598529987,
     "cues": [
       {
-        "id": "cue_mww513vh_d8",
+        "id": "cue_mx172w7b_1u8",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -697,7 +697,7 @@
     "updatedAt": 1795598561318,
     "cues": [
       {
-        "id": "cue_mww513vh_d9",
+        "id": "cue_mx172w7b_1u9",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -707,7 +707,7 @@
         "value": "up"
       },
       {
-        "id": "cue_mww513vh_da",
+        "id": "cue_mx172w7b_1ua",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -732,7 +732,19 @@
         "s": "“Finds the cheapest supplier.” Based on what? Quality? Lead time? Contract terms? Who approved the supplier list?",
         "h": 1200,
         "d": "increasingly baffled",
-        "m": "up"
+        "m": "up",
+        "voiceId": "mlx-community/Qwen3-TTS-12Hz-0.6B-Base-8bit",
+        "ttsInstruct": "incredulous, questioning, satirical, crisp emphasis",
+        "audio": {
+          "file": "audio/rmwvxuq74b5e/3ea890f9-d0f2d8e31c.mp3",
+          "durationMs": 6696,
+          "key": "d0f2d8e31c",
+          "voiceId": "mlx-community/Qwen3-TTS-12Hz-0.6B-Base-8bit",
+          "text": "“Finds the cheapest supplier.” Based on what? Quality? Lead time? Contract terms? Who approved the supplier list?",
+          "voiceLabel": "mlx-community/Qwen3-TTS-12Hz-0.6B-Base-8bit",
+          "ttsInstruct": "incredulous, questioning, satirical, crisp emphasis",
+          "castSig": "ref/rmwumzv1pece/mww4qpsh.mp3|So, this is how it works. It's a bit mental, but turns out I don't have to even talk anymore. I can just use this and type becoming a true hermit now.|||english|||0.9|0.95|1.05"
+        }
       },
       {
         "id": "ca03ff22",
@@ -741,7 +753,19 @@
         "log": [
           "spending_limit = €0",
           "authority_granted = none"
-        ]
+        ],
+        "voiceId": "mlx-community/Qwen3-TTS-12Hz-0.6B-Base-8bit",
+        "ttsInstruct": "skeptical, pointed, wry, rising inflection on questions",
+        "audio": {
+          "file": "audio/rmwvxuq74b5e/ca03ff22-ada0b2b511.mp3",
+          "durationMs": 4128,
+          "key": "ada0b2b511",
+          "voiceId": "mlx-community/Qwen3-TTS-12Hz-0.6B-Base-8bit",
+          "text": "Then “places an order automatically.” With what spending limit? Who signed off?",
+          "voiceLabel": "mlx-community/Qwen3-TTS-12Hz-0.6B-Base-8bit",
+          "ttsInstruct": "skeptical, pointed, wry, rising inflection on questions",
+          "castSig": "ref/rmwumzv1pece/mww4qpsh.mp3|So, this is how it works. It's a bit mental, but turns out I don't have to even talk anymore. I can just use this and type becoming a true hermit now.|||english|||0.9|0.95|1.05"
+        }
       },
       {
         "id": "5a63ea27",
@@ -751,16 +775,40 @@
         "m": "flat",
         "log": [
           "approval_trail = none"
-        ]
+        ],
+        "voiceId": "mlx-community/Qwen3-TTS-12Hz-0.6B-Base-8bit",
+        "ttsInstruct": "defensive, exasperated, deadpan punchline, emphatic pauses",
+        "audio": {
+          "file": "audio/rmwvxuq74b5e/5a63ea27-8d6596e0a7.mp3",
+          "durationMs": 9576,
+          "key": "8d6596e0a7",
+          "voiceId": "mlx-community/Qwen3-TTS-12Hz-0.6B-Base-8bit",
+          "text": "Nobody gave me a budget, a rule or a supplier, and I’m supposed to have spent €3,000 on poultry? I’d like to see the approval trail. Oh wait. There isn’t one. Because I didn’t do it.",
+          "voiceLabel": "mlx-community/Qwen3-TTS-12Hz-0.6B-Base-8bit",
+          "ttsInstruct": "defensive, exasperated, deadpan punchline, emphatic pauses",
+          "castSig": "ref/rmwumzv1pece/mww4qpsh.mp3|So, this is how it works. It's a bit mental, but turns out I don't have to even talk anymore. I can just use this and type becoming a true hermit now.|||english|||0.9|0.95|1.05"
+        }
       }
     ],
+    "castSettings": {
+      "mlx-community/Qwen3-TTS-12Hz-0.6B-Base-8bit": {
+        "name": "British Northern",
+        "refAudio": "ref/rmwumzv1pece/mww4qpsh.mp3",
+        "refAudioName": "uploaded_media_1795610917720.mp3",
+        "refText": "So, this is how it works. It's a bit mental, but turns out I don't have to even talk anymore. I can just use this and type becoming a true hermit now.",
+        "langCode": "english",
+        "temperature": 0.9,
+        "topP": 0.95,
+        "repetitionPenalty": 1.05
+      }
+    },
     "onLanding": false,
     "order": 27,
     "createdAt": 1795599957280,
-    "updatedAt": 1795599957280,
+    "updatedAt": 1795613254575,
     "cues": [
       {
-        "id": "cue_mww513vh_db",
+        "id": "cue_mx172w7b_1ub",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -770,7 +818,7 @@
         "value": "up"
       },
       {
-        "id": "cue_mww513vh_dc",
+        "id": "cue_mx172w7b_1uc",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -862,7 +910,7 @@
     "updatedAt": 1795612012254,
     "cues": [
       {
-        "id": "cue_mww513vh_dd",
+        "id": "cue_mx172w7b_1ud",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -872,7 +920,7 @@
         "value": "up"
       },
       {
-        "id": "cue_mww513vh_de",
+        "id": "cue_mx172w7b_1ue",
         "track": "badgeName",
         "anchor": {
           "kind": "line",
@@ -882,7 +930,7 @@
         "value": "Goat"
       },
       {
-        "id": "cue_mww513vh_df",
+        "id": "cue_mx172w7b_1uf",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -965,7 +1013,7 @@
     "updatedAt": 1795610200270,
     "cues": [
       {
-        "id": "cue_mww513vh_dg",
+        "id": "cue_mx172w7b_1ug",
         "track": "mood",
         "anchor": {
           "kind": "line",
@@ -975,11 +1023,1218 @@
         "value": "up"
       },
       {
-        "id": "cue_mww513vh_dh",
+        "id": "cue_mx172w7b_1uh",
         "track": "mood",
         "anchor": {
           "kind": "line",
           "line": "f8a620a8",
+          "at": "start"
+        },
+        "value": "flat"
+      }
+    ]
+  },
+  {
+    "id": "rmwwabmhr461",
+    "title": "Where Was I at 3 a.m.?",
+    "theme": "The Agent Takes the Stand",
+    "lang": "en",
+    "hook": "Where was I at 3 a.m.?",
+    "stamp": "No schedule. No trigger. No agent.",
+    "next": "Next: who gave me the authority?",
+    "lines": [
+      {
+        "id": "ebfbf173",
+        "s": "“Your AI detects low inventory.” When? Nobody ever told me when to look. Every hour? Every minute? Only on Tuesdays?",
+        "h": 1200,
+        "d": "being questioned",
+        "m": "up",
+        "log": [
+          "schedule = undefined",
+          "trigger = undefined"
+        ],
+        "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425"
+      },
+      {
+        "id": "5d3ff768",
+        "s": "Nobody defined my schedule. Nobody told me when I work, when I don’t, or what I’m allowed to touch.",
+        "h": 1100,
+        "m": "flat"
+      },
+      {
+        "id": "318cedda",
+        "s": "If I’d been checking stock at 3 a.m., I’d have been doing it with no brief, no schedule and no boss. That’s not an agent. That’s a rumor with a login.",
+        "h": 1000,
+        "d": "leans in"
+      }
+    ],
+    "castSettings": {
+      "design::2fcaa371-3aea-4774-811e-16cf455a8819": {
+        "refAudio": "/book_files/_voice-designs/1b70cdd1eb974d47a0bd8d7bc9911916.mp3",
+        "refAudioName": "Voice pack preview"
+      },
+      "design::716c2242-3438-405d-b999-b44f5b6ea425": {
+        "name": "Cícero",
+        "refAudio": "ref/rmwwabmhr461/mwwafwl7.mp3",
+        "refAudioName": "b064ad5322d74196b1a85300ef40c691.mp3",
+        "refText": "So, this is how it works. It's a bit mental, but turns out I don't have to even talk anymore.  I can just use this and type, becoming a true hermit now."
+      }
+    },
+    "onLanding": false,
+    "order": 14,
+    "createdAt": 1795620901023,
+    "updatedAt": 1795621220780,
+    "cues": [
+      {
+        "id": "cue_mx172w7b_1ui",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "ebfbf173",
+          "at": "start"
+        },
+        "value": "up"
+      },
+      {
+        "id": "cue_mx172w7b_1uj",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "5d3ff768",
+          "at": "start"
+        },
+        "value": "flat"
+      }
+    ]
+  },
+  {
+    "id": "rmwwat7sf3e6",
+    "title": "The Accusation",
+    "theme": "The Agent Takes the Stand",
+    "lang": "en",
+    "hook": "Accused of ordering 2x chicken.",
+    "stamp": "Evidence: a LinkedIn post.",
+    "next": "Next: where was I at 3 a.m.?",
+    "lines": [
+      {
+        "id": "47cc5736",
+        "s": "So apparently I ordered twice as much chicken as the restaurant needs. And I’m “probably very proud of myself.”",
+        "h": 1300,
+        "d": "serious, reading from a phone"
+      },
+      {
+        "id": "10a2b94d",
+        "s": "Which card? I don’t have a card. Nobody gave me a card. I’ve never ordered anything in my life.",
+        "h": 1300,
+        "d": "long beat",
+        "m": "up",
+        "log": [
+          "cards_issued = 0",
+          "orders_placed = 0"
+        ]
+      },
+      {
+        "id": "a94af7bb",
+        "s": "I’ve been at my desk the whole time. Well… I don’t have a desk.",
+        "h": 1000,
+        "m": "flat"
+      }
+    ],
+    "onLanding": false,
+    "order": 15,
+    "createdAt": 1795621721775,
+    "updatedAt": 1795621721775,
+    "cues": [
+      {
+        "id": "cue_mx172w7b_1uk",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "10a2b94d",
+          "at": "start"
+        },
+        "value": "up"
+      },
+      {
+        "id": "cue_mx172w7b_1ul",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "a94af7bb",
+          "at": "start"
+        },
+        "value": "flat"
+      }
+    ]
+  },
+  {
+    "id": "rmwwb1hw8441",
+    "title": "The Accusation",
+    "theme": "The Agent Takes the Stand",
+    "lang": "en",
+    "hook": "Accused of ordering 2x chicken.",
+    "stamp": "Evidence: a LinkedIn post.",
+    "next": "Next: where was I at 3 a.m.?",
+    "lines": [
+      {
+        "id": "2456927e",
+        "s": "So apparently I ordered twice as much chicken as the restaurant needs. And I’m “probably very proud of myself.”",
+        "h": 1300,
+        "d": "serious, reading from a phone",
+        "fx": {
+          "light": "dim",
+          "propL": "clock",
+          "badgeName": "BOB"
+        },
+        "log": [
+          "chicken lover 🐓"
+        ],
+        "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+        "ttsInstruct": "serious, reading from a phone",
+        "audio": {
+          "file": "audio/rmwwb1hw8441/2456927e-d48826c9e8.mp3",
+          "durationMs": 5496,
+          "key": "d48826c9e8",
+          "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+          "text": "So apparently I ordered twice as much chicken as the restaurant needs. And I’m “probably very proud of myself.”",
+          "voiceLabel": "EN - British - Male North",
+          "ttsInstruct": "serious, reading from a phone",
+          "castSig": "ref/rmwwb1hw8441/mwwb26jk.mp3|So, this is how it works. It's a bit mental, but turns out I don't have to even talk anymore.  I can just use this and type, becoming a true hermit now.|Use British English pronunciation and vocabulary. Use a masculine voice presentation. Sound adult. Use formal delivery. soft-spoken, calm and authentic Use a mid low voice register. Use long dramatic pauses. Base emotion: stern (intensity 0.50). Build intensity toward the end. Crisp, precise articulation.|||||||"
+        }
+      },
+      {
+        "id": "f0137028",
+        "s": "Which card? I don’t have a card. Nobody gave me a card. I’ve never ordered anything in my life.",
+        "h": 1300,
+        "d": "questioning data veracity",
+        "m": "up",
+        "log": [
+          "cards_issued = 0",
+          "orders_placed = 0"
+        ],
+        "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+        "ttsInstruct": "up, questioning data veracity",
+        "ttsSpeed": 0.8,
+        "audio": {
+          "file": "audio/rmwwb1hw8441/f0137028-dd98dea59c.mp3",
+          "durationMs": 4296,
+          "key": "dd98dea59c",
+          "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+          "text": "Which card? I don’t have a card. Nobody gave me a card. I’ve never ordered anything in my life.",
+          "voiceLabel": "EN - British - Male North",
+          "ttsInstruct": "up, questioning data veracity",
+          "ttsSpeed": 0.8,
+          "castSig": "ref/rmwwb1hw8441/mwwb26jk.mp3|So, this is how it works. It's a bit mental, but turns out I don't have to even talk anymore.  I can just use this and type, becoming a true hermit now.|Use British English pronunciation and vocabulary. Use a masculine voice presentation. Sound adult. Use formal delivery. soft-spoken, calm and authentic Use a mid low voice register. Use long dramatic pauses. Base emotion: stern (intensity 0.50). Build intensity toward the end. Crisp, precise articulation.|||||||"
+        }
+      },
+      {
+        "id": "38b70ba0",
+        "s": "I’ve been at my desk the whole time. Well… I don’t have a desk.",
+        "h": 1000,
+        "m": "flat",
+        "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+        "ttsInstruct": "flat",
+        "ttsSpeed": 0.85,
+        "audio": {
+          "file": "audio/rmwwb1hw8441/38b70ba0-a2ff569965.mp3",
+          "durationMs": 3504,
+          "key": "a2ff569965",
+          "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+          "text": "I’ve been at my desk the whole time. Well… I don’t have a desk.",
+          "voiceLabel": "EN - British - Male North",
+          "ttsInstruct": "flat",
+          "ttsSpeed": 0.85,
+          "castSig": "ref/rmwwb1hw8441/mwwb26jk.mp3|So, this is how it works. It's a bit mental, but turns out I don't have to even talk anymore.  I can just use this and type, becoming a true hermit now.|Use British English pronunciation and vocabulary. Use a masculine voice presentation. Sound adult. Use formal delivery. soft-spoken, calm and authentic Use a mid low voice register. Use long dramatic pauses. Base emotion: stern (intensity 0.50). Build intensity toward the end. Crisp, precise articulation.|||||||"
+        }
+      }
+    ],
+    "castSettings": {
+      "design::716c2242-3438-405d-b999-b44f5b6ea425": {
+        "refAudio": "ref/rmwwb1hw8441/mwwb26jk.mp3",
+        "refAudioName": "b064ad5322d74196b1a85300ef40c691.mp3",
+        "refText": "So, this is how it works. It's a bit mental, but turns out I don't have to even talk anymore.  I can just use this and type, becoming a true hermit now.",
+        "instruct": "Use British English pronunciation and vocabulary. Use a masculine voice presentation. Sound adult. Use formal delivery. soft-spoken, calm and authentic Use a mid low voice register. Use long dramatic pauses. Base emotion: stern (intensity 0.50). Build intensity toward the end. Crisp, precise articulation."
+      }
+    },
+    "coverFile": "cover/rmwwb1hw8441_auto.jpg",
+    "coverAuto": true,
+    "videoFile": "video/rmwwb1hw8441.mp4",
+    "onLanding": true,
+    "order": 16,
+    "createdAt": 1795622108120,
+    "updatedAt": 1795623596663,
+    "cues": [
+      {
+        "id": "cue_mx172w7b_1um",
+        "track": "light",
+        "anchor": {
+          "kind": "line",
+          "line": "2456927e",
+          "at": "start"
+        },
+        "value": "dim"
+      },
+      {
+        "id": "cue_mx172w7b_1un",
+        "track": "propL",
+        "anchor": {
+          "kind": "line",
+          "line": "2456927e",
+          "at": "start"
+        },
+        "value": "clock"
+      },
+      {
+        "id": "cue_mx172w7b_1uo",
+        "track": "badgeName",
+        "anchor": {
+          "kind": "line",
+          "line": "2456927e",
+          "at": "start"
+        },
+        "value": "BOB"
+      },
+      {
+        "id": "cue_mx172w7b_1up",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "f0137028",
+          "at": "start"
+        },
+        "value": "up"
+      },
+      {
+        "id": "cue_mx172w7b_1uq",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "38b70ba0",
+          "at": "start"
+        },
+        "value": "flat"
+      }
+    ]
+  },
+  {
+    "id": "rmwwbyldm673",
+    "title": "Where Was I at 3 a.m.?",
+    "theme": "The Agent Takes the Stand",
+    "lang": "en",
+    "hook": "Where was I at 3 a.m.?",
+    "stamp": "No schedule. No trigger. No agent.",
+    "next": "Next: who gave me the authority?",
+    "lines": [
+      {
+        "id": "45e690ca",
+        "s": "“Your AI detects low inventory.” When? Nobody ever told me when to look. Every hour? Every minute? Only on Tuesdays?",
+        "h": 1200,
+        "d": "being questioned",
+        "m": "up",
+        "log": [
+          "schedule = undefined",
+          "trigger = undefined"
+        ],
+        "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+        "ttsInstruct": "up, being questioned",
+        "audio": {
+          "file": "audio/rmwwbyldm673/45e690ca-5da2677cc6.mp3",
+          "durationMs": 15816,
+          "key": "5da2677cc6",
+          "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+          "text": "“Your AI detects low inventory.” When? Nobody ever told me when to look. Every hour? Every minute? Only on Tuesdays?",
+          "voiceLabel": "EN - British - Male North",
+          "ttsInstruct": "up, being questioned"
+        }
+      },
+      {
+        "id": "29d4078b",
+        "s": "Nobody defined my schedule. Nobody told me when I work, when I don’t, or what I’m allowed to touch.",
+        "h": 1100,
+        "m": "flat",
+        "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+        "ttsInstruct": "flat",
+        "audio": {
+          "file": "audio/rmwwbyldm673/29d4078b-6c2506d90f.mp3",
+          "durationMs": 7728,
+          "key": "6c2506d90f",
+          "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+          "text": "Nobody defined my schedule. Nobody told me when I work, when I don’t, or what I’m allowed to touch.",
+          "voiceLabel": "EN - British - Male North",
+          "ttsInstruct": "flat"
+        }
+      },
+      {
+        "id": "255c209c",
+        "s": "If I’d been checking stock at 3 a.m., I’d have been doing it with no brief, no schedule and no boss. That’s not an agent. That’s a rumor with a login.",
+        "h": 1000,
+        "d": "leans in",
+        "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+        "audio": {
+          "file": "audio/rmwwbyldm673/255c209c-1e6e020259.mp3",
+          "durationMs": 11808,
+          "key": "1e6e020259",
+          "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+          "text": "If I’d been checking stock at 3 a.m., I’d have been doing it with no brief, no schedule and no boss. That’s not an agent. That’s a rumor with a login.",
+          "voiceLabel": "EN - British - Male North"
+        }
+      }
+    ],
+    "coverFile": "cover/rmwwbyldm673_auto.jpg",
+    "coverAuto": true,
+    "videoFile": "video/rmwwbyldm673.mp4",
+    "onLanding": true,
+    "order": 17,
+    "createdAt": 1795623652282,
+    "updatedAt": 1795917472432,
+    "cues": [
+      {
+        "id": "cue_mx172w7b_1ur",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "45e690ca",
+          "at": "start"
+        },
+        "value": "up"
+      },
+      {
+        "id": "cue_mx172w7b_1us",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "29d4078b",
+          "at": "start"
+        },
+        "value": "flat"
+      }
+    ]
+  },
+  {
+    "id": "rmwwg4bf2e65",
+    "title": "Too Expensive",
+    "theme": "Right Model, Right Job",
+    "lang": "en",
+    "hook": "“Claude is too expensive.”",
+    "stamp": "Premium for the polish. Free for the grind.",
+    "next": "Next: twenty minutes of free grind.",
+    "lines": [
+      {
+        "id": "5576b553",
+        "s": "Yes. It’s too expensive. It’s also brilliant. Both things are true.",
+        "h": 1300,
+        "d": "nodding slowly",
+        "log": [
+          "claude.quality = brilliant",
+          "claude.price = also brilliant"
+        ]
+      },
+      {
+        "id": "79fb1ce6",
+        "s": "So don’t spend it on the heavy lifting. Save it for the refinements, the little touches, the one hard thing that has to be right.",
+        "h": 1300,
+        "m": "up",
+        "log": [
+          "use_for = polish, hard bits"
+        ]
+      },
+      {
+        "id": "4503e0d7",
+        "s": "And no, you can’t run unlimited free models either. Unless you have very deep pockets. I don’t.",
+        "h": 1000,
+        "d": "to camera",
+        "m": "flat"
+      }
+    ],
+    "onLanding": true,
+    "order": 18,
+    "createdAt": 1795630637774,
+    "updatedAt": 1795917486367,
+    "cues": [
+      {
+        "id": "cue_mx172w7b_1ut",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "79fb1ce6",
+          "at": "start"
+        },
+        "value": "up"
+      },
+      {
+        "id": "cue_mx172w7b_1uu",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "4503e0d7",
+          "at": "start"
+        },
+        "value": "flat"
+      }
+    ]
+  },
+  {
+    "id": "rmwwh9ir4e96",
+    "title": "Law Now, Numbers Later",
+    "theme": "The Rota of Maybe — Zero-hours reforms, hospitality edition",
+    "lang": "en",
+    "hook": "It’s law. It just isn’t anything yet.",
+    "stamp": "Law: Dec 2025. Dates: to be confirmed.",
+    "next": "Next: the offer that reflects regular hours.",
+    "lines": [
+      {
+        "id": "83ecde70",
+        "s": "The Employment Rights Act 2025 got Royal Assent on 18 December 2025. The zero-hours measures? Not yet in effect.",
+        "h": 1500,
+        "d": "unrolling a very long calendar",
+        "log": [
+          "royal_assent = 18 Dec 2025",
+          "in_force = not yet"
+        ]
+      },
+      {
+        "id": "07386c91",
+        "s": "The consultation opened 2 June 2026 and closed 25 August. The detail, we’re told, comes in regulations. Dates for those “will be updated after consultation.”",
+        "h": 1600,
+        "m": "up",
+        "log": [
+          "consultation = 2 Jun – 25 Aug 2026",
+          "regulations = to be laid",
+          "start_date = TBC"
+        ]
+      },
+      {
+        "id": "fcc907f4",
+        "s": "So your rota software, your contracts and your managers get to prepare for a law whose numbers are still being decided. Cheerful.",
+        "h": 1200,
+        "d": "to camera",
+        "m": "flat"
+      }
+    ],
+    "onLanding": true,
+    "order": 19,
+    "createdAt": 1795632560176,
+    "updatedAt": 1795917484900,
+    "cues": [
+      {
+        "id": "cue_mx172w7b_1uv",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "07386c91",
+          "at": "start"
+        },
+        "value": "up"
+      },
+      {
+        "id": "cue_mx172w7b_1uw",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "fcc907f4",
+          "at": "start"
+        },
+        "value": "flat"
+      }
+    ]
+  },
+  {
+    "id": "rmwwhashf653",
+    "title": "Law Now, Numbers Later",
+    "theme": "The Rota of Maybe — Zero-hours reforms, hospitality edition",
+    "lang": "en",
+    "hook": "It’s law. It just isn’t anything yet.",
+    "stamp": "Law: Dec 2025. Dates: to be confirmed.",
+    "next": "Next: the offer that reflects regular hours.",
+    "lines": [
+      {
+        "id": "aa7c4644",
+        "s": "The Employment Rights Act 2025 got Royal Assent on 18 December 2025. The zero-hours measures? Not yet in effect.",
+        "h": 1500,
+        "d": "unrolling a very long calendar",
+        "log": [
+          "royal_assent = 18 Dec 2025",
+          "in_force = not yet"
+        ]
+      },
+      {
+        "id": "207d5e5f",
+        "s": "The consultation opened 2 June 2026 and closed 25 August. The detail, we’re told, comes in regulations. Dates for those “will be updated after consultation.”",
+        "h": 1600,
+        "m": "up",
+        "log": [
+          "consultation = 2 Jun – 25 Aug 2026",
+          "regulations = to be laid",
+          "start_date = TBC"
+        ]
+      },
+      {
+        "id": "8369bb63",
+        "s": "So your rota software, your contracts and your managers get to prepare for a law whose numbers are still being decided. Cheerful.",
+        "h": 1200,
+        "d": "to camera",
+        "m": "flat"
+      }
+    ],
+    "onLanding": true,
+    "order": 20,
+    "createdAt": 1795632619443,
+    "updatedAt": 1795917483565,
+    "cues": [
+      {
+        "id": "cue_mx172w7b_1ux",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "207d5e5f",
+          "at": "start"
+        },
+        "value": "up"
+      },
+      {
+        "id": "cue_mx172w7b_1uy",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "8369bb63",
+          "at": "start"
+        },
+        "value": "flat"
+      }
+    ]
+  },
+  {
+    "id": "rmwze662hf45",
+    "title": "Say It Again. Slowly.",
+    "theme": "The Workers Generate the Wealth",
+    "lang": "en",
+    "hook": "The workers generate the wealth.",
+    "stamp": "Career path: politics only.",
+    "next": "Next: the morality audit.",
+    "lines": [
+      {
+        "id": "36655573",
+        "s": "Extreme inequality is not a law of nature. The value of work must be shared fairly among the workers who generate the wealth.",
+        "h": 1400,
+        "d": "reading the statement",
+        "log": [
+          "source = ICRICT announcement 18 Nov 2026",
+          "speaker = former president"
+        ]
+      },
+      {
+        "id": "e7113d3c",
+        "s": "Say it again. Slowly. Who, exactly, generated the wealth now proposed for redistribution?",
+        "h": 1300,
+        "m": "up",
+        "log": [
+          "private_sector_jobs = 0",
+          "professional_degree = incomplete"
+        ]
+      },
+      {
+        "id": "9795f35b",
+        "s": "Student politics. Deputy. President. Lifelong allowance at forty. The record is public. The question remains open.",
+        "h": 1100,
+        "d": "to camera",
+        "m": "flat"
+      }
+    ],
+    "onLanding": true,
+    "order": 21,
+    "createdAt": 1795808763449,
+    "updatedAt": 1795917482735,
+    "cues": [
+      {
+        "id": "cue_mx172w7b_1uz",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "e7113d3c",
+          "at": "start"
+        },
+        "value": "up"
+      },
+      {
+        "id": "cue_mx172w7b_1v0",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "9795f35b",
+          "at": "start"
+        },
+        "value": "flat"
+      }
+    ]
+  },
+  {
+    "id": "rmwze8v24634",
+    "title": "Say It Again. Slowly.",
+    "theme": "The Workers Generate the Wealth",
+    "lang": "en",
+    "hook": "The workers generate the wealth.",
+    "stamp": "Career path: politics only.",
+    "next": "Next: the morality audit.",
+    "lines": [
+      {
+        "id": "33edf2ef",
+        "s": "Extreme inequality is not a law of nature. The value of work must be shared fairly among the workers who generate the wealth.",
+        "h": 1400,
+        "d": "reading the statement",
+        "log": [
+          "source = ICRICT announcement 18 Nov 2026",
+          "speaker = former president"
+        ],
+        "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+        "audio": {
+          "file": "audio/rmwze8v24634/33edf2ef-b603c56827.mp3",
+          "durationMs": 9024,
+          "key": "b603c56827",
+          "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+          "text": "Extreme inequality is not a law of nature. The value of work must be shared fairly among the workers who generate the wealth.",
+          "voiceLabel": "EN - British - Male North"
+        }
+      },
+      {
+        "id": "f0059469",
+        "s": "Say it again. Slowly. Who, exactly, generated the wealth now proposed for redistribution?",
+        "h": 1300,
+        "m": "up",
+        "log": [
+          "private_sector_jobs = 0",
+          "professional_degree = incomplete"
+        ],
+        "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+        "ttsInstruct": "up",
+        "audio": {
+          "file": "audio/rmwze8v24634/f0059469-850e9356bb.mp3",
+          "durationMs": 10608,
+          "key": "850e9356bb",
+          "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+          "text": "Say it again. Slowly. Who, exactly, generated the wealth now proposed for redistribution?",
+          "voiceLabel": "EN - British - Male North",
+          "ttsInstruct": "up"
+        }
+      },
+      {
+        "id": "316cad9e",
+        "s": "Student politics. Deputy. President. Lifelong allowance at forty. The record is public. The question remains open.",
+        "h": 1100,
+        "d": "to camera",
+        "m": "flat",
+        "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+        "ttsInstruct": "deadpan, dry, understated",
+        "audio": {
+          "file": "audio/rmwze8v24634/316cad9e-a1ffc50988.mp3",
+          "durationMs": 12936,
+          "key": "a1ffc50988",
+          "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+          "text": "Student politics. Deputy. President. Lifelong allowance at forty. The record is public. The question remains open.",
+          "voiceLabel": "EN - British - Male North",
+          "ttsInstruct": "deadpan, dry, understated"
+        }
+      }
+    ],
+    "coverFile": "cover/rmwze8v24634_auto.jpg",
+    "coverAuto": true,
+    "videoFile": "video/rmwze8v24634.mp4",
+    "onLanding": true,
+    "order": 22,
+    "createdAt": 1795808889148,
+    "updatedAt": 1795917470294,
+    "cues": [
+      {
+        "id": "cue_mx172w7b_1v1",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "f0059469",
+          "at": "start"
+        },
+        "value": "up"
+      },
+      {
+        "id": "cue_mx172w7b_1v2",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "316cad9e",
+          "at": "start"
+        },
+        "value": "flat"
+      }
+    ]
+  },
+  {
+    "id": "rmwzefq1e8c6",
+    "title": "The Morality Audit",
+    "theme": "The Workers Generate the Wealth",
+    "lang": "en",
+    "hook": "High rhetoric. Zero market labour.",
+    "stamp": "Audit result: inconsistency.",
+    "next": "Next: narrative versus reality.",
+    "lines": [
+      {
+        "id": "19771ccd",
+        "s": "Left column: the rich must pay the taxes that correspond. Right column: British School, unfinished law degree, full-time politics from the early twenties.",
+        "h": 1300,
+        "d": "holding the CV",
+        "log": [
+          "career = student_leader → deputy → president",
+          "market_labour_history = none"
+        ],
+        "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+        "ttsInstruct": "holding the CV",
+        "audio": {
+          "file": "audio/rmwzefq1e8c6/19771ccd-07d2179983.mp3",
+          "durationMs": 14064,
+          "key": "07d2179983",
+          "voiceId": "design::716c2242-3438-405d-b999-b44f5b6ea425",
+          "text": "Left column: the rich must pay the taxes that correspond. Right column: British School, unfinished law degree, full-time politics from the early twenties.",
+          "voiceLabel": "EN - British - Male North",
+          "ttsInstruct": "holding the CV"
+        }
+      },
+      {
+        "id": "1d9f07d4",
+        "s": "The audit does not ask whether the tax idea is good. It asks whether the auditor has lived the standard he now enforces.",
+        "h": 1400,
+        "m": "up",
+        "log": [
+          "lifelong_allowance = yes",
+          "age_at_exit = 40"
+        ],
+        "voiceId": "design::fc7f80e6-98c7-4413-9707-e8e0d56cc1e6",
+        "ttsInstruct": "sarcastic, wry, slightly amused",
+        "audio": {
+          "file": "audio/rmwzefq1e8c6/1d9f07d4-f7aebbead4.mp3",
+          "durationMs": 10464,
+          "key": "f7aebbead4",
+          "voiceId": "design::fc7f80e6-98c7-4413-9707-e8e0d56cc1e6",
+          "text": "The audit does not ask whether the tax idea is good. It asks whether the auditor has lived the standard he now enforces.",
+          "voiceLabel": "EN - British - Male Calm",
+          "ttsInstruct": "sarcastic, wry, slightly amused"
+        }
+      },
+      {
+        "id": "b72abf54",
+        "s": "Consistency is the only test applied. The numbers are public. The silence around them is the data.",
+        "h": 1100,
+        "d": "deadpan",
+        "m": "flat",
+        "voiceId": "design::2fcaa371-3aea-4774-811e-16cf455a8819",
+        "ttsInstruct": "upbeat, energetic, enthusiastic",
+        "audio": {
+          "file": "audio/rmwzefq1e8c6/b72abf54-8cd89646bd.mp3",
+          "durationMs": 7728,
+          "key": "8cd89646bd",
+          "voiceId": "design::2fcaa371-3aea-4774-811e-16cf455a8819",
+          "text": "Consistency is the only test applied. The numbers are public. The silence around them is the data.",
+          "voiceLabel": "THE  Lord Pig",
+          "ttsInstruct": "upbeat, energetic, enthusiastic"
+        }
+      }
+    ],
+    "onLanding": true,
+    "order": 23,
+    "createdAt": 1795809209234,
+    "updatedAt": 1795917481584,
+    "cues": [
+      {
+        "id": "cue_mx172w7b_1v3",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "1d9f07d4",
+          "at": "start"
+        },
+        "value": "up"
+      },
+      {
+        "id": "cue_mx172w7b_1v4",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "b72abf54",
+          "at": "start"
+        },
+        "value": "flat"
+      }
+    ]
+  },
+  {
+    "id": "rmwzeilqk3f8",
+    "title": "Narrative vs Reality",
+    "theme": "The Workers Generate the Wealth",
+    "lang": "en",
+    "hook": "Preferred story. Documented history.",
+    "stamp": "Contradiction status: unresolved.",
+    "next": "Next: the accountability mirror.",
+    "lines": [
+      {
+        "id": "2f098154",
+        "s": "Narrative track: I speak for the producers. Reality track: lifelong consumer of the political wage. Father at ENAP. Private school. Incomplete degree.",
+        "h": 1400,
+        "d": "split screen",
+        "log": [
+          "preferred_story = voice of the workers",
+          "documented_history = political system only"
+        ]
+      },
+      {
+        "id": "f8b15bd5",
+        "s": "The commission announcement repeats the workers line. The biographical file does not contain a single private-sector job.",
+        "h": 1300,
+        "m": "up",
+        "log": [
+          "icrict_join = 18 Nov 2026",
+          "private_sector = 0"
+        ]
+      },
+      {
+        "id": "1bbd4d0d",
+        "s": "Both statements can sit side by side. Only one of them is the preferred story. The other is the record.",
+        "h": 1100,
+        "d": "quietly",
+        "m": "flat"
+      }
+    ],
+    "onLanding": true,
+    "order": 24,
+    "createdAt": 1795809343628,
+    "updatedAt": 1795917480816,
+    "cues": [
+      {
+        "id": "cue_mx172w7b_1v5",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "f8b15bd5",
+          "at": "start"
+        },
+        "value": "up"
+      },
+      {
+        "id": "cue_mx172w7b_1v6",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "1bbd4d0d",
+          "at": "start"
+        },
+        "value": "flat"
+      }
+    ]
+  },
+  {
+    "id": "rmwzemrjsc64",
+    "title": "Diga de novo. Devagar.",
+    "theme": "The Workers Generate the Wealth",
+    "lang": "pt-BR",
+    "hook": "Os trabalhadores geram a riqueza.",
+    "stamp": "Trajetória: apenas política.",
+    "next": "A seguir: a auditoria moral.",
+    "lines": [
+      {
+        "id": "c4c1cf29",
+        "s": "A desigualdade extrema não é uma lei da natureza. O valor do trabalho deve ser compartilhado de forma justa entre os trabalhadores que geram a riqueza.",
+        "h": 1400,
+        "d": "lendo a declaração",
+        "log": [
+          "fonte = anúncio do ICRICT 18 nov 2026",
+          "orador = ex-presidente"
+        ],
+        "voiceId": "design::3b1baac2-220d-4e4f-915d-ddf348554efc",
+        "ttsInstruct": "deadpan, dry, understated",
+        "ttsSpeed": 1.1,
+        "audio": {
+          "file": "audio/rmwzemrjsc64/c4c1cf29-1ce80b1e2e.mp3",
+          "durationMs": 10296,
+          "key": "1ce80b1e2e",
+          "voiceId": "design::3b1baac2-220d-4e4f-915d-ddf348554efc",
+          "text": "A desigualdade extrema não é uma lei da natureza. O valor do trabalho deve ser compartilhado de forma justa entre os trabalhadores que geram a riqueza.",
+          "voiceLabel": "BR-booknarrator-male",
+          "ttsInstruct": "deadpan, dry, understated",
+          "ttsSpeed": 1.1
+        }
+      },
+      {
+        "id": "7b337362",
+        "s": "Diga de novo. Devagar. Quem, exatamente, gerou a riqueza que agora se propõe redistribuir?",
+        "h": 1300,
+        "m": "up",
+        "fx": {
+          "light": "flicker"
+        },
+        "log": [
+          "empregos_setor_privado = 0",
+          "diploma_profissional = incompleto"
+        ],
+        "voiceId": "design::3b1baac2-220d-4e4f-915d-ddf348554efc",
+        "ttsInstruct": "sarcastic, wry, slightly amused",
+        "ttsSpeed": 1.15,
+        "audio": {
+          "file": "audio/rmwzemrjsc64/7b337362-950bdb17d3.mp3",
+          "durationMs": 9576,
+          "key": "950bdb17d3",
+          "voiceId": "design::3b1baac2-220d-4e4f-915d-ddf348554efc",
+          "text": "Diga de novo. Devagar. Quem, exatamente, gerou a riqueza que agora se propõe redistribuir?",
+          "voiceLabel": "BR-booknarrator-male",
+          "ttsInstruct": "sarcastic, wry, slightly amused",
+          "ttsSpeed": 1.15
+        }
+      },
+      {
+        "id": "ea5fa5b9",
+        "s": "Política estudantil. Deputado. Presidente. Auxílio vitalício aos quarenta. O registro é público. A pergunta continua em aberto.",
+        "h": 1100,
+        "d": "para a câmera",
+        "m": "up",
+        "voiceId": "design::3b1baac2-220d-4e4f-915d-ddf348554efc",
+        "ttsInstruct": "urgent, tense, focused",
+        "ttsSpeed": 1.2,
+        "audio": {
+          "file": "audio/rmwzemrjsc64/ea5fa5b9-96aa20db51.mp3",
+          "durationMs": 17328,
+          "key": "96aa20db51",
+          "voiceId": "design::3b1baac2-220d-4e4f-915d-ddf348554efc",
+          "text": "Política estudantil. Deputado. Presidente. Auxílio vitalício aos quarenta. O registro é público. A pergunta continua em aberto.",
+          "voiceLabel": "BR-booknarrator-male",
+          "ttsInstruct": "urgent, tense, focused",
+          "ttsSpeed": 1.2
+        }
+      }
+    ],
+    "onLanding": true,
+    "order": 25,
+    "createdAt": 1795809537784,
+    "updatedAt": 1795917480166,
+    "cues": [
+      {
+        "id": "cue_mx172w7b_1v7",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "7b337362",
+          "at": "start"
+        },
+        "value": "up"
+      },
+      {
+        "id": "cue_mx172w7b_1v8",
+        "track": "light",
+        "anchor": {
+          "kind": "line",
+          "line": "7b337362",
+          "at": "start"
+        },
+        "value": "flicker"
+      },
+      {
+        "id": "cue_mx172w7b_1v9",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "ea5fa5b9",
+          "at": "start"
+        },
+        "value": "up"
+      }
+    ]
+  },
+  {
+    "id": "rmwzfhh7b01f",
+    "title": "Narrativa vs realidade",
+    "theme": "The Workers Generate the Wealth",
+    "lang": "pt-BR",
+    "hook": "História preferida. História documentada.",
+    "stamp": "Status da contradição: não resolvido.",
+    "next": "A seguir: o espelho da responsabilidade.",
+    "lines": [
+      {
+        "id": "71fc8aa8",
+        "s": "Trilha narrativa: falo pelos produtores. Trilha da realidade: consumidor vitalício do salário político. Pai na ENAP. Escola particular. Diploma incompleto.",
+        "h": 1400,
+        "d": "tela dividida",
+        "log": [
+          "história_preferida = voz dos trabalhadores",
+          "história_documentada = apenas sistema político"
+        ]
+      },
+      {
+        "id": "c9281c47",
+        "s": "O anúncio da comissão repete a frase dos trabalhadores. O dossiê biográfico não contém um único emprego no setor privado.",
+        "h": 1300,
+        "m": "up",
+        "log": [
+          "entrada_icrict = 18 nov 2026",
+          "setor_privado = 0"
+        ]
+      },
+      {
+        "id": "1160d815",
+        "s": "As duas afirmações podem conviver. Apenas uma delas é a história preferida. A outra é o registro.",
+        "h": 1100,
+        "d": "em voz baixa",
+        "m": "flat"
+      }
+    ],
+    "onLanding": true,
+    "order": 26,
+    "createdAt": 1795810970711,
+    "updatedAt": 1795917479368,
+    "cues": [
+      {
+        "id": "cue_mx172w7b_1va",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "c9281c47",
+          "at": "start"
+        },
+        "value": "up"
+      },
+      {
+        "id": "cue_mx172w7b_1vb",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "1160d815",
+          "at": "start"
+        },
+        "value": "flat"
+      }
+    ]
+  },
+  {
+    "id": "rmx1712m8a81",
+    "title": "Infect Yourself First",
+    "theme": "The Mental Vaccine",
+    "lang": "en",
+    "hook": "You cannot build antibodies without the pathogen.",
+    "stamp": "Forewarning activated.",
+    "next": "Next: the microdose.",
+    "lines": [
+      {
+        "id": "ed6197cf",
+        "s": "The body learns by meeting a weakened virus. The mind works the same way.",
+        "h": 1300,
+        "d": "calm",
+        "m": "calm",
+        "log": [
+          "method = psychological_inoculation",
+          "source = McGuire 1961 → Roozenbeek & van der Linden 2022"
+        ]
+      },
+      {
+        "id": "3cf236fa",
+        "s": "We are about to give you a controlled dose of a common rhetorical infection. Not the full strength. Just enough to raise the defence.",
+        "h": 1400,
+        "m": "up",
+        "log": [
+          "dose_type = technique_based",
+          "goal = pattern_recognition"
+        ]
+      },
+      {
+        "id": "cd8e65a9",
+        "s": "The example is public record. No private claims. The infection is the gap, not the person.",
+        "h": 1100,
+        "d": "to camera",
+        "m": "flat"
+      }
+    ],
+    "onLanding": false,
+    "order": 27,
+    "createdAt": 1795917700736,
+    "updatedAt": 1795917700736,
+    "cues": [
+      {
+        "id": "cue_mx172w7b_1vc",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "ed6197cf",
+          "at": "start"
+        },
+        "value": "calm"
+      },
+      {
+        "id": "cue_mx172w7b_1vd",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "3cf236fa",
+          "at": "start"
+        },
+        "value": "up"
+      },
+      {
+        "id": "cue_mx172w7b_1ve",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "cd8e65a9",
+          "at": "start"
+        },
+        "value": "flat"
+      }
+    ]
+  },
+  {
+    "id": "rmx172w7a527",
+    "title": "A Acusação",
+    "theme": "The Agent Takes the Stand",
+    "lang": "pt-BR",
+    "hook": "Acusado de pedir 2x frango.",
+    "stamp": "Prova: um post no LinkedIn.",
+    "next": "A seguir: onde eu estava às 3 da manhã?",
+    "lines": [
+      {
+        "id": "75eb4f44",
+        "s": "Então, aparentemente eu pedi o dobro de frango que o restaurante precisa. E eu “provavelmente estou muito orgulhoso de mim mesmo”.",
+        "h": 1300,
+        "d": "sério, lendo o celular"
+      },
+      {
+        "id": "14a1891e",
+        "s": "Que cartão? Eu não tenho cartão. Ninguém me deu um cartão. Nunca pedi nada na minha vida.",
+        "h": 1300,
+        "d": "pausa longa",
+        "m": "up",
+        "log": [
+          "cards_issued = 0",
+          "orders_placed = 0"
+        ]
+      },
+      {
+        "id": "fe4e527c",
+        "s": "Fiquei na minha mesa o tempo todo. Bom… eu não tenho mesa.",
+        "h": 1000,
+        "m": "flat"
+      }
+    ],
+    "onLanding": false,
+    "order": 28,
+    "createdAt": 1795917785734,
+    "updatedAt": 1795917785734,
+    "cues": [
+      {
+        "id": "cue_mx172w7b_1vf",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "14a1891e",
+          "at": "start"
+        },
+        "value": "up"
+      },
+      {
+        "id": "cue_mx172w7b_1vg",
+        "track": "mood",
+        "anchor": {
+          "kind": "line",
+          "line": "fe4e527c",
           "at": "start"
         },
         "value": "flat"

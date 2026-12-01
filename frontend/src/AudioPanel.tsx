@@ -154,7 +154,16 @@ export default function AudioPanel(p: Props) {
       const url = URL.createObjectURL(res.data)
       audition(url)
     } catch (e) {
-      setTestErr((err) => ({ ...err, [voiceId]: errMsg(e) }))
+      let msg = errMsg(e)
+      if (axios.isAxiosError(e) && e.response?.data instanceof Blob) {
+        try {
+          const j = JSON.parse(await e.response.data.text()) as { error?: string }
+          if (j.error) msg = j.error
+        } catch {
+          /* non-JSON error blob */
+        }
+      }
+      setTestErr((err) => ({ ...err, [voiceId]: msg }))
     } finally {
       setTestingCast((t) => ({ ...t, [voiceId]: false }))
     }

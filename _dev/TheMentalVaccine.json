@@ -1,0 +1,1432 @@
+{
+  "de": {
+    "title": "Die mentale Impfung",
+    "sub": "Band I · Fünf Reels · Psychologische Impfung · Die Infektion nutzen, um Immunität aufzubauen.<br>Drücke Play.",
+    "badge": "DAS LABOR",
+    "name": "Der Impfende",
+    "pause": "Pause",
+    "resume": "Fortsetzen",
+    "replay": "Wiederholen",
+    "playAll": "Alle fünf abspielen",
+    "fine": "Alle biografischen und institutionellen Fakten, die als Mikrodosis verwendet werden, stammen aus öffentlichen Aufzeichnungen: British-School-Besuch, unvollständiger Jurabschluss, Vollzeit-Politiklaufbahn ab studentischer Führung, lebenslange Ex-Präsidentenrente nach chilenischem Recht und die ICRICT-Ankündigung vom 18. November 2026. Die abgeschwächte Dosis ist die beobachtbare Inkonsistenz, keine private Behauptung. Mustererkennung ist das Ziel. Der Rahmen der Heuchelei-Architektur privilegiert Evidenz vor Erzählung.",
+    "reels": [
+      {
+        "n": "Infiziere dich zuerst selbst",
+        "hook": "Ohne den Erreger kann man keine Antikörper bilden.",
+        "next": "Weiter: die Mikrodosis.",
+        "stamp": "Vorwarnung aktiviert.",
+        "l": [
+          {
+            "d": "ruhig",
+            "m": "calm",
+            "s": "Der Körper lernt, indem er einem abgeschwächten Virus begegnet. Der Geist funktioniert genauso.",
+            "log": ["Methode = psychologische_Impfung", "Quelle = McGuire 1961 → Roozenbeek & van der Linden 2022"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Wir verabreichen dir gleich eine kontrollierte Dosis einer verbreiteten rhetorischen Infektion. Nicht die volle Stärke. Gerade genug, um die Abwehr zu wecken.",
+            "log": ["Dosisart = technikbasiert", "Ziel = Mustererkennung"],
+            "h": 1400
+          },
+          {
+            "d": "zur Kamera",
+            "m": "flat",
+            "s": "Das Beispiel ist öffentlich dokumentiert. Keine privaten Behauptungen. Die Infektion ist die Lücke, nicht die Person.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Die Mikrodosis",
+        "hook": "Hoher moralischer Anspruch. Null Marktarbeit.",
+        "next": "Weiter: erkenne die Technik.",
+        "stamp": "Abgeschwächte Form der Technik.",
+        "l": [
+          {
+            "d": "hält den Lebenslauf",
+            "s": "Linke Spalte: Die Arbeiter erzeugen den Reichtum. Rechte Spalte: British School, unvollständiger Jurabschluss, Vollzeitpolitik seit Anfang zwanzig, lebenslange Zuwendung mit vierzig.",
+            "log": ["Laufbahn = Studentenführer → Abgeordneter → Präsident", "Erwerbsarbeitsgeschichte = keine"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Die Infektion ist nicht die Steueridee. Die Infektion ist die ungeprüfte Lücke zwischen der Sprache der Arbeit und der tatsächlichen Arbeitsgeschichte.",
+            "log": ["icrict_beitritt = 18. Nov. 2026", "Zuwendung = lebenslang", "Alter_beim_Ausstieg = 40"],
+            "h": 1400
+          },
+          {
+            "d": "mit todernster Miene",
+            "m": "flat",
+            "s": "Wir geben dir die Lücke in ihrer schwächsten Form, damit du üben kannst, sie zu sehen. Das ist die Mikrodosis.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Erkenne die Technik",
+        "hook": "Benenne sie, bevor sie dich benennt.",
+        "next": "Weiter: erzeuge die Gegenwehr.",
+        "stamp": "Übung zur Technikererkennung.",
+        "l": [
+          {
+            "d": "beobachtet das Muster",
+            "s": "Achte auf die moralische Erhöhung einer Gruppe, der der Sprecher nie angehört hat. Achte auf die saubere Trennung zwischen der behaupteten Tugend und dem gelebten Leben.",
+            "log": ["Technik_01 = moralische_Selbsterhöhung", "Technik_02 = selektive_Rahmung"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Achte auf die Implikation, dass das Hinterfragen der Lücke ein Angriff auf die Tugend selbst sei. Diese Bewegungen erscheinen auch in anderen geschützten Narrativen.",
+            "log": ["Technik_03 = Narrativschutz", "Technik_04 = Identitätsschild"],
+            "h": 1300
+          },
+          {
+            "d": "zur Kamera",
+            "m": "flat",
+            "s": "Übe an diesem Fall, damit du sie anderswo wiedererkennst. Linke Seite, rechte Seite, jede Seite. Die Technik ist dieselbe.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Erzeuge die Gegenwehr",
+        "hook": "Der Antikörper ist eine Frage.",
+        "next": "Weiter: Auffrischungsimpfungen.",
+        "stamp": "Aktive Verteidigungsübung.",
+        "l": [
+          {
+            "d": "hält den Spiegel",
+            "s": "Der erste Antikörper ist einfach: Würde dieselbe Behauptung bestehen, wenn die eigene Akte des Sprechers daneben gelegt würde?",
+            "log": ["Verteidigung_01 = Rechenschaftsspiegel"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Der zweite: Verlangt die Rhetorik vom Publikum, die Biografie zu ignorieren? Der dritte: Würde dieser Sprecher dieselbe Lücke bei einem Gegner akzeptieren?",
+            "log": ["Verteidigung_02 = Werte_vs_Verhalten", "Verteidigung_03 = Reziprozitätstest"],
+            "h": 1400
+          },
+          {
+            "d": "leise",
+            "m": "flat",
+            "s": "Du musst die Politik nicht ablehnen. Du musst nur die ungeschützte Inkonsistenz verweigern.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Auffrischungsimpfungen",
+        "hook": "Immunität ist kein einmaliges Ereignis.",
+        "next": "Übe weiter.",
+        "stamp": "Erhaltungsprotokoll.",
+        "l": [
+          {
+            "d": "ruhig",
+            "m": "calm",
+            "s": "Eine Exposition verblasst. Wiederholte kurze Übung nicht. Wende dieselbe Mikrodosis-Methode auf jeden hohen moralischen Anspruch an, der mit einer geschützten Biografie kommt.",
+            "log": ["Status = geimpft", "Nächste_Aktion = an_neuen_Fällen_üben"],
+            "h": 1400
+          },
+          {
+            "s": "Linke Seite, rechte Seite, jede Seite. Die Technik ist dieselbe. Das Ziel ist nicht Zynismus. Das Ziel ist Mustererkennung, die in beide Richtungen funktioniert.",
+            "log": ["Kreuzschutz = ja", "Zynismusrisiko = überwacht"],
+            "h": 1300
+          },
+          {
+            "d": "leichtes Lächeln",
+            "s": "Du hast nun die abgeschwächte Form erhalten. Nutze sie. Behalte die Daten. Behalte die Aussagen. Lass die Akte sprechen.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "nl": {
+    "title": "Het mentale vaccin",
+    "sub": "Deel I · Vijf reels · Psychologische inoculatie · De infectie gebruiken om immuniteit op te bouwen.<br>Druk op play.",
+    "badge": "HET LAB",
+    "name": "De inoculator",
+    "pause": "Pauze",
+    "resume": "Hervatten",
+    "replay": "Opnieuw",
+    "playAll": "Alle vijf afspelen",
+    "fine": "Alle biografische en institutionele feiten die als microdosis worden gebruikt, komen uit openbare registers: bezoek aan de British School, onvoltooide rechtenstudie, voltijdse politieke loopbaan vanaf studentenleiderschap, levenslange toelage voor ex-presidenten volgens Chileens recht en de ICRICT-aankondiging van 18 november 2026. De verzwakte dosis is de waarneembare inconsistentie, geen particuliere beschuldiging. Patroonherkenning is het doel. Het kader van de architectuur van hypocrisie bevoorrecht bewijs boven verhaal.",
+    "reels": [
+      {
+        "n": "Besmet jezelf eerst",
+        "hook": "Je kunt geen antistoffen opbouwen zonder het pathogeen.",
+        "next": "Volgende: de microdosis.",
+        "stamp": "Voorwaarschuwing geactiveerd.",
+        "l": [
+          {
+            "d": "kalm",
+            "m": "calm",
+            "s": "Het lichaam leert door een verzwakt virus te ontmoeten. De geest werkt op dezelfde manier.",
+            "log": ["methode = psychologische_inoculatie", "bron = McGuire 1961 → Roozenbeek & van der Linden 2022"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "We gaan je een gecontroleerde dosis geven van een veelvoorkomende retorische infectie. Niet de volle sterkte. Net genoeg om de afweer op te wekken.",
+            "log": ["dosis_type = techniekgebaseerd", "doel = patroonherkenning"],
+            "h": 1400
+          },
+          {
+            "d": "naar de camera",
+            "m": "flat",
+            "s": "Het voorbeeld is openbaar dossier. Geen particuliere beweringen. De infectie is de kloof, niet de persoon.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "De microdosis",
+        "hook": "Hoge morele claim. Nul marktarbeid.",
+        "next": "Volgende: herken de techniek.",
+        "stamp": "Verzwakte vorm van de techniek.",
+        "l": [
+          {
+            "d": "houdt het cv vast",
+            "s": "Linkerkolom: de arbeiders genereren de rijkdom. Rechterkolom: British School, onvoltooide rechtenstudie, voltijdse politiek vanaf begin twintig, levenslange toelage op veertig.",
+            "log": ["loopbaan = studentenleider → volksvertegenwoordiger → president", "geschiedenis_van_loonarbeid = geen"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "De infectie is niet het belastingidee. De infectie is de ononderzochte kloof tussen de taal van arbeid en de werkelijke arbeidsgeschiedenis.",
+            "log": ["icrict_toetreding = 18 nov. 2026", "toelage = levenslang", "leeftijd_bij_vertrek = 40"],
+            "h": 1400
+          },
+          {
+            "d": "met doodernstig gezicht",
+            "m": "flat",
+            "s": "We geven je de kloof in haar zwakste vorm, zodat je kunt oefenen haar te zien. Dat is de microdosis.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Herken de techniek",
+        "hook": "Benoem het voordat het jou benoemt.",
+        "next": "Volgende: genereer de tegenzet.",
+        "stamp": "Oefening in techniekherkenning.",
+        "l": [
+          {
+            "d": "observeert het patroon",
+            "s": "Let op de morele verheffing van een groep waar de spreker nooit bij hoorde. Let op de schone scheiding tussen de geclaimde deugd en het geleefde leven.",
+            "log": ["techniek_01 = morele_zelfverheffing", "techniek_02 = selectieve_kadering"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Let op de implicatie dat het bevragen van de kloof een aanval op de deugd zelf is. Deze bewegingen verschijnen in andere beschermde verhalen.",
+            "log": ["techniek_03 = narratieve_bescherming", "techniek_04 = identiteitsschild"],
+            "h": 1300
+          },
+          {
+            "d": "naar de camera",
+            "m": "flat",
+            "s": "Oefen op deze, zodat je ze elders herkent. Linkerkant, rechterkant, elke kant. De techniek is dezelfde.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Genereer de tegenzet",
+        "hook": "Het antilichaam is een vraag.",
+        "next": "Volgende: boostershots.",
+        "stamp": "Actieve verdedigingsoefening.",
+        "l": [
+          {
+            "d": "houdt de spiegel vast",
+            "s": "Het eerste antilichaam is eenvoudig: zou dezelfde claim standhouden als het eigen dossier van de spreker ernaast werd gelegd?",
+            "log": ["verdediging_01 = verantwoordingsspiegel"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Het tweede: vereist de retoriek dat het publiek de biografie negeert? Het derde: zou deze spreker de identieke kloof bij een tegenstander accepteren?",
+            "log": ["verdediging_02 = waarden_vs_gedrag", "verdediging_03 = wederkerigheidstest"],
+            "h": 1400
+          },
+          {
+            "d": "zachtjes",
+            "m": "flat",
+            "s": "Je hoeft het beleid niet af te wijzen. Je hoeft alleen de onbeschermde inconsistentie te weigeren.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Boostershots",
+        "hook": "Immuniteit is geen eenmalige gebeurtenis.",
+        "next": "Blijf oefenen.",
+        "stamp": "Onderhoudsprotocol.",
+        "l": [
+          {
+            "d": "kalm",
+            "m": "calm",
+            "s": "Eén blootstelling vervaagt. Herhaalde korte oefening niet. Pas dezelfde microdosismethode toe op elke hoge morele claim die met een beschermde biografie komt.",
+            "log": ["status = geïnoculeerd", "volgende_actie = oefenen_op_nieuwe_gevallen"],
+            "h": 1400
+          },
+          {
+            "s": "Linkerkant, rechterkant, elke kant. De techniek is dezelfde. Het doel is geen cynisme. Het doel is patroonherkenning die in beide richtingen werkt.",
+            "log": ["kruisbescherming = ja", "cynismerisico = gemonitord"],
+            "h": 1300
+          },
+          {
+            "d": "kleine glimlach",
+            "s": "Je hebt nu de verzwakte vorm gekregen. Gebruik haar. Bewaar de data. Bewaar de uitspraken. Laat het dossier spreken.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "title": "The Mental Vaccine",
+    "sub": "Volume I · Five reels · Psychological inoculation · Using the infection to build immunity.<br>Press play.",
+    "badge": "THE LAB",
+    "name": "The inoculator",
+    "pause": "Pause",
+    "resume": "Resume",
+    "replay": "Replay",
+    "playAll": "Play all five",
+    "fine": "All biographical and institutional facts used as the microdose are drawn from public records: British School attendance, incomplete law degree, full-time political trajectory from student leadership, lifelong ex-presidential allowance under Chilean law, and the 18 November 2026 ICRICT announcement. The weakened dose is the observable inconsistency, not a private allegation. Pattern recognition is the goal. The Architecture of Hypocrisy framework privileges evidence before narrative.",
+    "reels": [
+      {
+        "n": "Infect Yourself First",
+        "hook": "You cannot build antibodies without the pathogen.",
+        "next": "Next: the microdose.",
+        "stamp": "Forewarning activated.",
+        "l": [
+          {
+            "d": "calm",
+            "m": "calm",
+            "s": "The body learns by meeting a weakened virus. The mind works the same way.",
+            "log": ["method = psychological_inoculation", "source = McGuire 1961 → Roozenbeek & van der Linden 2022"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "We are about to give you a controlled dose of a common rhetorical infection. Not the full strength. Just enough to raise the defence.",
+            "log": ["dose_type = technique_based", "goal = pattern_recognition"],
+            "h": 1400
+          },
+          {
+            "d": "to camera",
+            "m": "flat",
+            "s": "The example is public record. No private claims. The infection is the gap, not the person.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "The Microdose",
+        "hook": "High moral claim. Zero market labour.",
+        "next": "Next: spot the technique.",
+        "stamp": "Weakened form of the technique.",
+        "l": [
+          {
+            "d": "holding the CV",
+            "s": "Left column: the workers generate the wealth. Right column: British School, unfinished law degree, full-time politics from the early twenties, lifelong allowance at forty.",
+            "log": ["career = student_leader → deputy → president", "market_labour_history = none"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "The infection is not the tax idea. The infection is the unexamined gap between the language of labour and the actual labour history.",
+            "log": ["icrict_join = 18 Nov 2026", "allowance = lifelong", "age_at_exit = 40"],
+            "h": 1400
+          },
+          {
+            "d": "deadpan",
+            "m": "flat",
+            "s": "We give you the gap in its weakest form so you can practise seeing it. That is the microdose.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Spot the Technique",
+        "hook": "Name it before it names you.",
+        "next": "Next: generate the counter.",
+        "stamp": "Technique recognition drill.",
+        "l": [
+          {
+            "d": "watching the pattern",
+            "s": "Watch for the moral elevation of a group the speaker has never joined. Watch for the clean separation between the virtue claimed and the life lived.",
+            "log": ["technique_01 = moral_grandstanding", "technique_02 = selective_framing"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Watch for the implication that questioning the gap is an attack on the virtue itself. These moves appear in other protected narratives.",
+            "log": ["technique_03 = narrative_protection", "technique_04 = identity_shield"],
+            "h": 1300
+          },
+          {
+            "d": "to camera",
+            "m": "flat",
+            "s": "Practise on this one so you recognise them elsewhere. Left side, right side, any side. The technique is the same.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Generate the Counter",
+        "hook": "The antibody is a question.",
+        "next": "Next: booster shots.",
+        "stamp": "Active defence practice.",
+        "l": [
+          {
+            "d": "holding the mirror",
+            "s": "The first antibody is simple: would the same claim survive if the speaker's own record were placed beside it?",
+            "log": ["defence_01 = accountability_mirror"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "The second: does the rhetoric require the audience to ignore the biography? The third: would this speaker accept the identical gap from an opponent?",
+            "log": ["defence_02 = values_vs_conduct", "defence_03 = reciprocity_test"],
+            "h": 1400
+          },
+          {
+            "d": "quietly",
+            "m": "flat",
+            "s": "You do not need to reject the policy. You only need to refuse the unprotected inconsistency.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Booster Shots",
+        "hook": "Immunity is not a one-time event.",
+        "next": "Keep practising.",
+        "stamp": "Maintenance protocol.",
+        "l": [
+          {
+            "d": "calm",
+            "m": "calm",
+            "s": "One exposure fades. Repeated short practice does not. Apply the same microdose method to any high moral claim that arrives with a protected biography.",
+            "log": ["status = inoculated", "next_action = practise_on_new_cases"],
+            "h": 1400
+          },
+          {
+            "s": "Left side, right side, any side. The technique is the same. The goal is not cynicism. The goal is pattern recognition that works in both directions.",
+            "log": ["cross_protection = yes", "cynicism_risk = monitored"],
+            "h": 1300
+          },
+          {
+            "d": "small smile",
+            "s": "You have now been given the weakened form. Use it. Keep the dates. Keep the statements. Let the record talk.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "es": {
+    "title": "La vacuna mental",
+    "sub": "Volumen I · Cinco reels · Inoculación psicológica · Usar la infección para construir inmunidad.<br>Pulsa play.",
+    "badge": "EL LABORATORIO",
+    "name": "El inoculador",
+    "pause": "Pausa",
+    "resume": "Reanudar",
+    "replay": "Repetir",
+    "playAll": "Reproducir los cinco",
+    "fine": "Todos los hechos biográficos e institucionales usados como microdosis proceden de registros públicos: asistencia a la British School, carrera de derecho incompleta, trayectoria política a tiempo completo desde el liderazgo estudiantil, asignación vitalicia para expresidentes según la ley chilena y el anuncio del ICRICT del 18 de noviembre de 2026. La dosis debilitada es la inconsistencia observable, no una alegación privada. El reconocimiento de patrones es el objetivo. El marco de la arquitectura de la hipocresía privilegia la evidencia antes que el relato.",
+    "reels": [
+      {
+        "n": "Inféctate primero",
+        "hook": "No se pueden construir anticuerpos sin el patógeno.",
+        "next": "Siguiente: la microdosis.",
+        "stamp": "Advertencia previa activada.",
+        "l": [
+          {
+            "d": "tranquilo",
+            "m": "calm",
+            "s": "El cuerpo aprende al encontrarse con un virus debilitado. La mente funciona igual.",
+            "log": ["método = inoculación_psicológica", "fuente = McGuire 1961 → Roozenbeek & van der Linden 2022"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Estamos a punto de darte una dosis controlada de una infección retórica común. No la fuerza completa. Solo lo suficiente para levantar la defensa.",
+            "log": ["tipo_de_dosis = basada_en_técnicas", "objetivo = reconocimiento_de_patrones"],
+            "h": 1400
+          },
+          {
+            "d": "a cámara",
+            "m": "flat",
+            "s": "El ejemplo es registro público. Sin afirmaciones privadas. La infección es la brecha, no la persona.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "La microdosis",
+        "hook": "Alta afirmación moral. Cero trabajo de mercado.",
+        "next": "Siguiente: detecta la técnica.",
+        "stamp": "Forma debilitada de la técnica.",
+        "l": [
+          {
+            "d": "sosteniendo el CV",
+            "s": "Columna izquierda: los trabajadores generan la riqueza. Columna derecha: British School, derecho inconcluso, política a tiempo completo desde los primeros veinte, asignación vitalicia a los cuarenta.",
+            "log": ["trayectoria = líder_estudiantil → diputado → presidente", "historial_de_trabajo_de_mercado = ninguno"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "La infección no es la idea fiscal. La infección es la brecha no examinada entre el lenguaje del trabajo y la historia laboral real.",
+            "log": ["incorporación_al_icrict = 18 nov. 2026", "asignación = vitalicia", "edad_al_salir = 40"],
+            "h": 1400
+          },
+          {
+            "d": "con gesto impasible",
+            "m": "flat",
+            "s": "Te damos la brecha en su forma más débil para que practiques verla. Esa es la microdosis.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Detecta la técnica",
+        "hook": "Nómbrala antes de que te nombre.",
+        "next": "Siguiente: genera la contra.",
+        "stamp": "Ejercicio de reconocimiento de técnicas.",
+        "l": [
+          {
+            "d": "observando el patrón",
+            "s": "Fíjate en la elevación moral de un grupo al que el orador nunca se ha unido. Fíjate en la separación limpia entre la virtud proclamada y la vida vivida.",
+            "log": ["técnica_01 = grandilocuencia_moral", "técnica_02 = encuadre_selectivo"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Fíjate en la implicación de que cuestionar la brecha es un ataque a la virtud misma. Estos movimientos aparecen en otras narrativas protegidas.",
+            "log": ["técnica_03 = protección_narrativa", "técnica_04 = escudo_de_identidad"],
+            "h": 1300
+          },
+          {
+            "d": "a cámara",
+            "m": "flat",
+            "s": "Practica con esta para reconocerlas en otros lugares. Lado izquierdo, lado derecho, cualquier lado. La técnica es la misma.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Genera la contra",
+        "hook": "El anticuerpo es una pregunta.",
+        "next": "Siguiente: dosis de refuerzo.",
+        "stamp": "Práctica de defensa activa.",
+        "l": [
+          {
+            "d": "sosteniendo el espejo",
+            "s": "El primer anticuerpo es simple: ¿sobreviviría la misma afirmación si el propio registro del orador se colocara al lado?",
+            "log": ["defensa_01 = espejo_de_rendición_de_cuentas"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "El segundo: ¿la retórica exige que la audiencia ignore la biografía? El tercero: ¿aceptaría este orador la misma brecha en un oponente?",
+            "log": ["defensa_02 = valores_vs_conducta", "defensa_03 = prueba_de_reciprocidad"],
+            "h": 1400
+          },
+          {
+            "d": "en voz baja",
+            "m": "flat",
+            "s": "No necesitas rechazar la política. Solo necesitas rechazar la inconsistencia sin protección.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Dosis de refuerzo",
+        "hook": "La inmunidad no es un evento único.",
+        "next": "Sigue practicando.",
+        "stamp": "Protocolo de mantenimiento.",
+        "l": [
+          {
+            "d": "tranquilo",
+            "m": "calm",
+            "s": "Una exposición se desvanece. La práctica breve repetida no. Aplica el mismo método de microdosis a cualquier alta afirmación moral que llegue con una biografía protegida.",
+            "log": ["estado = inoculado", "próxima_acción = practicar_con_casos_nuevos"],
+            "h": 1400
+          },
+          {
+            "s": "Lado izquierdo, lado derecho, cualquier lado. La técnica es la misma. El objetivo no es el cinismo. El objetivo es el reconocimiento de patrones que funciona en ambas direcciones.",
+            "log": ["protección_cruzada = sí", "riesgo_de_cinismo = vigilado"],
+            "h": 1300
+          },
+          {
+            "d": "sonrisa leve",
+            "s": "Ahora se te ha dado la forma debilitada. Úsala. Conserva las fechas. Conserva las declaraciones. Deja hablar al registro.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "fr": {
+    "title": "Le vaccin mental",
+    "sub": "Volume I · Cinq reels · Inoculation psychologique · Utiliser l'infection pour construire l'immunité.<br>Appuyez sur play.",
+    "badge": "LE LABO",
+    "name": "L'inoculateur",
+    "pause": "Pause",
+    "resume": "Reprendre",
+    "replay": "Rejouer",
+    "playAll": "Lire les cinq",
+    "fine": "Tous les faits biographiques et institutionnels utilisés comme microdose proviennent de registres publics : scolarité à la British School, licence de droit inachevée, parcours politique à plein temps depuis le leadership étudiant, allocation viagère des anciens présidents en droit chilien et annonce de l'ICRICT du 18 novembre 2026. La dose affaiblie est l'incohérence observable, non une allégation privée. La reconnaissance de schémas est l'objectif. Le cadre de l'architecture de l'hypocrisie privilégie la preuve avant le récit.",
+    "reels": [
+      {
+        "n": "Infectez-vous d'abord",
+        "hook": "On ne construit pas d'anticorps sans le pathogène.",
+        "next": "Ensuite : la microdose.",
+        "stamp": "Avertissement préalable activé.",
+        "l": [
+          {
+            "d": "calme",
+            "m": "calm",
+            "s": "Le corps apprend en rencontrant un virus affaibli. L'esprit fonctionne de la même manière.",
+            "log": ["méthode = inoculation_psychologique", "source = McGuire 1961 → Roozenbeek & van der Linden 2022"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Nous allons vous donner une dose contrôlée d'une infection rhétorique courante. Pas la pleine puissance. Juste assez pour éveiller la défense.",
+            "log": ["type_de_dose = basée_sur_les_techniques", "objectif = reconnaissance_de_schémas"],
+            "h": 1400
+          },
+          {
+            "d": "face caméra",
+            "m": "flat",
+            "s": "L'exemple est un dossier public. Aucune allégation privée. L'infection, c'est l'écart, pas la personne.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "La microdose",
+        "hook": "Haute prétention morale. Zéro travail marchand.",
+        "next": "Ensuite : repérez la technique.",
+        "stamp": "Forme affaiblie de la technique.",
+        "l": [
+          {
+            "d": "tenant le CV",
+            "s": "Colonne de gauche : les travailleurs génèrent la richesse. Colonne de droite : British School, droit inachevé, politique à plein temps dès le début de la vingtaine, allocation à vie à quarante ans.",
+            "log": ["parcours = dirigeant_étudiant → député → président", "historique_de_travail_marchand = aucun"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "L'infection n'est pas l'idée fiscale. L'infection est l'écart non examiné entre le langage du travail et l'histoire réelle du travail.",
+            "log": ["adhésion_icrict = 18 nov. 2026", "allocation = à vie", "âge_à_la_sortie = 40"],
+            "h": 1400
+          },
+          {
+            "d": "impassible",
+            "m": "flat",
+            "s": "Nous vous donnons l'écart dans sa forme la plus faible pour que vous puissiez vous entraîner à le voir. Voilà la microdose.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Repérez la technique",
+        "hook": "Nommez-la avant qu'elle ne vous nomme.",
+        "next": "Ensuite : générez la contre-mesure.",
+        "stamp": "Exercice de reconnaissance des techniques.",
+        "l": [
+          {
+            "d": "observant le schéma",
+            "s": "Guettez l'élévation morale d'un groupe auquel l'orateur n'a jamais appartenu. Guettez la séparation nette entre la vertu revendiquée et la vie vécue.",
+            "log": ["technique_01 = grandiloquence_morale", "technique_02 = cadrage_sélectif"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Guettez l'implication que remettre en question l'écart est une attaque contre la vertu elle-même. Ces manœuvres apparaissent dans d'autres récits protégés.",
+            "log": ["technique_03 = protection_narrative", "technique_04 = bouclier_identitaire"],
+            "h": 1300
+          },
+          {
+            "d": "face caméra",
+            "m": "flat",
+            "s": "Entraînez-vous sur celui-ci pour les reconnaître ailleurs. Côté gauche, côté droit, n'importe quel côté. La technique est la même.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Générez la contre-mesure",
+        "hook": "L'anticorps est une question.",
+        "next": "Ensuite : les rappels.",
+        "stamp": "Pratique de défense active.",
+        "l": [
+          {
+            "d": "tenant le miroir",
+            "s": "Le premier anticorps est simple : la même affirmation survivrait-elle si le propre dossier de l'orateur était placé à côté ?",
+            "log": ["défense_01 = miroir_de_responsabilité"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Le deuxième : la rhétorique exige-t-elle que le public ignore la biographie ? Le troisième : cet orateur accepterait-il l'écart identique chez un adversaire ?",
+            "log": ["défense_02 = valeurs_vs_conduite", "défense_03 = test_de_réciprocité"],
+            "h": 1400
+          },
+          {
+            "d": "à voix basse",
+            "m": "flat",
+            "s": "Vous n'avez pas besoin de rejeter la politique. Vous avez seulement besoin de refuser l'incohérence non protégée.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Rappels",
+        "hook": "L'immunité n'est pas un événement unique.",
+        "next": "Continuez à pratiquer.",
+        "stamp": "Protocole d'entretien.",
+        "l": [
+          {
+            "d": "calme",
+            "m": "calm",
+            "s": "Une exposition s'estompe. Une pratique brève répétée non. Appliquez la même méthode de microdose à toute haute prétention morale qui arrive avec une biographie protégée.",
+            "log": ["statut = inoculé", "action_suivante = pratiquer_sur_de_nouveaux_cas"],
+            "h": 1400
+          },
+          {
+            "s": "Côté gauche, côté droit, n'importe quel côté. La technique est la même. Le but n'est pas le cynisme. Le but est une reconnaissance de schémas qui fonctionne dans les deux sens.",
+            "log": ["protection_croisée = oui", "risque_de_cynisme = surveillé"],
+            "h": 1300
+          },
+          {
+            "d": "léger sourire",
+            "s": "Vous avez maintenant reçu la forme affaiblie. Utilisez-la. Gardez les dates. Gardez les déclarations. Laissez parler le dossier.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "it": {
+    "title": "Il vaccino mentale",
+    "sub": "Volume I · Cinque reel · Inoculazione psicologica · Usare l'infezione per costruire immunità.<br>Premi play.",
+    "badge": "IL LABORATORIO",
+    "name": "L'inoculatore",
+    "pause": "Pausa",
+    "resume": "Riprendi",
+    "replay": "Ripeti",
+    "playAll": "Riproduci tutti e cinque",
+    "fine": "Tutti i fatti biografici e istituzionali usati come microdose provengono da registri pubblici: frequenza della British School, laurea in legge incompleta, percorso politico a tempo pieno dalla leadership studentesca, assegno vitalizio per ex presidenti secondo la legge cilena e annuncio ICRICT del 18 novembre 2026. La dose indebolita è l'incoerenza osservabile, non un'accusa privata. Il riconoscimento di schemi è l'obiettivo. Il quadro dell'architettura dell'ipocrisia privilegia la prova prima del racconto.",
+    "reels": [
+      {
+        "n": "Infettati per primo",
+        "hook": "Non si costruiscono anticorpi senza il patogeno.",
+        "next": "Poi: la microdose.",
+        "stamp": "Avvertimento preventivo attivato.",
+        "l": [
+          {
+            "d": "calmo",
+            "m": "calm",
+            "s": "Il corpo impara incontrando un virus indebolito. La mente funziona allo stesso modo.",
+            "log": ["metodo = inoculazione_psicologica", "fonte = McGuire 1961 → Roozenbeek & van der Linden 2022"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Stiamo per darti una dose controllata di una comune infezione retorica. Non la forza piena. Solo quanto basta per sollevare la difesa.",
+            "log": ["tipo_di_dose = basata_sulle_tecniche", "obiettivo = riconoscimento_di_schemi"],
+            "h": 1400
+          },
+          {
+            "d": "verso la camera",
+            "m": "flat",
+            "s": "L'esempio è un registro pubblico. Nessuna affermazione privata. L'infezione è il divario, non la persona.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "La microdose",
+        "hook": "Alta pretesa morale. Zero lavoro di mercato.",
+        "next": "Poi: individua la tecnica.",
+        "stamp": "Forma indebolita della tecnica.",
+        "l": [
+          {
+            "d": "tiene il CV",
+            "s": "Colonna sinistra: i lavoratori generano la ricchezza. Colonna destra: British School, legge incompleta, politica a tempo pieno dai primi vent'anni, assegno vitalizio a quaranta.",
+            "log": ["carriera = leader_studentesco → deputato → presidente", "storia_di_lavoro_di_mercato = nessuna"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "L'infezione non è l'idea fiscale. L'infezione è il divario non esaminato tra il linguaggio del lavoro e la storia lavorativa reale.",
+            "log": ["adesione_icrict = 18 nov. 2026", "assegno = vitalizio", "età_alla_uscita = 40"],
+            "h": 1400
+          },
+          {
+            "d": "impassibile",
+            "m": "flat",
+            "s": "Ti diamo il divario nella sua forma più debole così puoi esercitarti a vederlo. Questa è la microdose.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Individua la tecnica",
+        "hook": "Nominala prima che lei nomini te.",
+        "next": "Poi: genera la contromisura.",
+        "stamp": "Esercizio di riconoscimento delle tecniche.",
+        "l": [
+          {
+            "d": "osserva lo schema",
+            "s": "Guarda all'elevazione morale di un gruppo a cui l'oratore non ha mai appartenuto. Guarda alla netta separazione tra la virtù rivendicata e la vita vissuta.",
+            "log": ["tecnica_01 = grandigia_morale", "tecnica_02 = inquadratura_selettiva"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Guarda all'implicazione che mettere in dubbio il divario sia un attacco alla virtù stessa. Queste mosse appaiono in altri racconti protetti.",
+            "log": ["tecnica_03 = protezione_narrativa", "tecnica_04 = scudo_identitario"],
+            "h": 1300
+          },
+          {
+            "d": "verso la camera",
+            "m": "flat",
+            "s": "Esercitati su questo per riconoscerle altrove. Lato sinistro, lato destro, qualsiasi lato. La tecnica è la stessa.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Genera la contromisura",
+        "hook": "L'anticorpo è una domanda.",
+        "next": "Poi: i richiami.",
+        "stamp": "Pratica di difesa attiva.",
+        "l": [
+          {
+            "d": "tiene lo specchio",
+            "s": "Il primo anticorpo è semplice: la stessa affermazione sopravvivrebbe se il registro dell'oratore fosse messo accanto?",
+            "log": ["difesa_01 = specchio_di_responsabilità"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Il secondo: la retorica esige che il pubblico ignori la biografia? Il terzo: questo oratore accetterebbe lo stesso divario in un avversario?",
+            "log": ["difesa_02 = valori_vs_condotta", "difesa_03 = test_di_reciprocità"],
+            "h": 1400
+          },
+          {
+            "d": "sottovoce",
+            "m": "flat",
+            "s": "Non devi rifiutare la politica. Devi solo rifiutare l'incoerenza non protetta.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Richiami",
+        "hook": "L'immunità non è un evento unico.",
+        "next": "Continua a esercitarti.",
+        "stamp": "Protocollo di mantenimento.",
+        "l": [
+          {
+            "d": "calmo",
+            "m": "calm",
+            "s": "Un'esposizione svanisce. La pratica breve ripetuta no. Applica lo stesso metodo della microdose a ogni alta pretesa morale che arriva con una biografia protetta.",
+            "log": ["stato = inoculato", "azione_successiva = esercitarsi_su_nuovi_casi"],
+            "h": 1400
+          },
+          {
+            "s": "Lato sinistro, lato destro, qualsiasi lato. La tecnica è la stessa. Lo scopo non è il cinismo. Lo scopo è il riconoscimento di schemi che funziona in entrambe le direzioni.",
+            "log": ["protezione_incrociata = sì", "rischio_di_cinismo = monitorato"],
+            "h": 1300
+          },
+          {
+            "d": "lieve sorriso",
+            "s": "Ora ti è stata data la forma indebolita. Usala. Conserva le date. Conserva le dichiarazioni. Lascia parlare il registro.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "pl": {
+    "title": "Szczepionka mentalna",
+    "sub": "Tom I · Pięć rolek · Inokulacja psychologiczna · Wykorzystanie infekcji do budowania odporności.<br>Naciśnij play.",
+    "badge": "LABORATORIUM",
+    "name": "Inokulator",
+    "pause": "Pauza",
+    "resume": "Wznów",
+    "replay": "Powtórz",
+    "playAll": "Odtwórz wszystkie pięć",
+    "fine": "Wszystkie fakty biograficzne i instytucjonalne użyte jako mikrodawka pochodzą z publicznych rejestrów: nauka w British School, nieukończone studia prawnicze, pełnoetatowa kariera polityczna od przywództwa studenckiego, dożywotnie uposażenie byłych prezydentów na mocy prawa chilijskiego oraz ogłoszenie ICRICT z 18 listopada 2026 r. Osłabiona dawka to obserwowalna niespójność, a nie prywatny zarzut. Rozpoznawanie wzorców jest celem. Ramy architektury hipokryzji preferują dowody przed narracją.",
+    "reels": [
+      {
+        "n": "Najpierw zaraź siebie",
+        "hook": "Nie zbudujesz przeciwciał bez patogenu.",
+        "next": "Dalej: mikrodawka.",
+        "stamp": "Ostrzeżenie wstępne aktywowane.",
+        "l": [
+          {
+            "d": "spokojnie",
+            "m": "calm",
+            "s": "Ciało uczy się, spotykając osłabionego wirusa. Umysł działa tak samo.",
+            "log": ["metoda = inokulacja_psychologiczna", "źródło = McGuire 1961 → Roozenbeek & van der Linden 2022"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Za chwilę damy ci kontrolowaną dawkę powszechnej infekcji retorycznej. Nie pełną siłę. Tyle, ile trzeba, by wzbudzić obronę.",
+            "log": ["typ_dawki = oparty_na_technikach", "cel = rozpoznawanie_wzorców"],
+            "h": 1400
+          },
+          {
+            "d": "do kamery",
+            "m": "flat",
+            "s": "Przykład jest publicznym zapisem. Żadnych prywatnych twierdzeń. Infekcją jest luka, nie osoba.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Mikrodawka",
+        "hook": "Wysokie roszczenie moralne. Zero pracy rynkowej.",
+        "next": "Dalej: rozpoznaj technikę.",
+        "stamp": "Osłabiona forma techniki.",
+        "l": [
+          {
+            "d": "trzyma CV",
+            "s": "Lewa kolumna: robotnicy tworzą bogactwo. Prawa kolumna: British School, nieukończone prawo, pełnoetatowa polityka od początku dwudziestki, dożywotnie uposażenie w wieku czterdziestu lat.",
+            "log": ["kariera = lider_studencki → deputowany → prezydent", "historia_pracy_rynkowej = brak"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Infekcją nie jest pomysł podatkowy. Infekcją jest niezbadana luka między językiem pracy a rzeczywistą historią pracy.",
+            "log": ["dołączenie_do_icrict = 18 lis. 2026", "uposażenie = dożywotnie", "wiek_przy_wyjściu = 40"],
+            "h": 1400
+          },
+          {
+            "d": "z kamienną twarzą",
+            "m": "flat",
+            "s": "Dajemy ci lukę w jej najsłabszej formie, abyś mógł ćwiczyć jej dostrzeganie. To jest mikrodawka.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Rozpoznaj technikę",
+        "hook": "Nazwij ją, zanim ona nazwie ciebie.",
+        "next": "Dalej: wytwórz kontrę.",
+        "stamp": "Ćwiczenie rozpoznawania technik.",
+        "l": [
+          {
+            "d": "obserwuje wzorzec",
+            "s": "Uważaj na moralne wywyższenie grupy, do której mówca nigdy nie należał. Uważaj na czyste oddzielenie głoszonej cnoty od przeżytego życia.",
+            "log": ["technika_01 = moralna_grandilokwencja", "technika_02 = selektywne_ramowanie"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Uważaj na sugestię, że kwestionowanie luki jest atakiem na samą cnotę. Te zagrania pojawiają się w innych chronionych narracjach.",
+            "log": ["technika_03 = ochrona_narracyjna", "technika_04 = tarcza_tożsamości"],
+            "h": 1300
+          },
+          {
+            "d": "do kamery",
+            "m": "flat",
+            "s": "Ćwicz na tym, aby rozpoznawać je gdzie indziej. Lewa strona, prawa strona, każda strona. Technika jest ta sama.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Wytwórz kontrę",
+        "hook": "Przeciwciało jest pytaniem.",
+        "next": "Dalej: dawki przypominające.",
+        "stamp": "Praktyka aktywnej obrony.",
+        "l": [
+          {
+            "d": "trzyma lustro",
+            "s": "Pierwsze przeciwciało jest proste: czy to samo twierdzenie przetrwałoby, gdyby obok postawiono własne akta mówcy?",
+            "log": ["obrona_01 = lustro_odpowiedzialności"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Drugie: czy retoryka wymaga, by odbiorcy ignorowali biografię? Trzecie: czy ten mówca zaakceptowałby identyczną lukę u przeciwnika?",
+            "log": ["obrona_02 = wartości_vs_postępowanie", "obrona_03 = test_wzajemności"],
+            "h": 1400
+          },
+          {
+            "d": "cicho",
+            "m": "flat",
+            "s": "Nie musisz odrzucać polityki. Musisz tylko odmówić niechronionej niespójności.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Dawki przypominające",
+        "hook": "Odporność nie jest jednorazowym wydarzeniem.",
+        "next": "Ćwicz dalej.",
+        "stamp": "Protokół podtrzymujący.",
+        "l": [
+          {
+            "d": "spokojnie",
+            "m": "calm",
+            "s": "Jedna ekspozycja blednie. Powtarzana krótka praktyka nie. Zastosuj tę samą metodę mikrodawki do każdego wysokiego roszczenia moralnego, które przychodzi z chronioną biografią.",
+            "log": ["status = zaszczepiony", "następne_działanie = ćwiczyć_na_nowych_przypadkach"],
+            "h": 1400
+          },
+          {
+            "s": "Lewa strona, prawa strona, każda strona. Technika jest ta sama. Celem nie jest cynizm. Celem jest rozpoznawanie wzorców, które działa w obu kierunkach.",
+            "log": ["ochrona_krzyżowa = tak", "ryzyko_cynizmu = monitorowane"],
+            "h": 1300
+          },
+          {
+            "d": "lekki uśmiech",
+            "s": "Otrzymałeś teraz osłabioną formę. Użyj jej. Zachowaj daty. Zachowaj oświadczenia. Pozwól mówić aktom.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "pt-BR": {
+    "title": "A vacina mental",
+    "sub": "Volume I · Cinco reels · Inoculação psicológica · Usar a infecção para construir imunidade.<br>Aperte play.",
+    "badge": "O LABORATÓRIO",
+    "name": "O inoculador",
+    "pause": "Pausar",
+    "resume": "Retomar",
+    "replay": "Repetir",
+    "playAll": "Reproduzir os cinco",
+    "fine": "Todos os fatos biográficos e institucionais usados como microdose vêm de registros públicos: frequência à British School, curso de direito incompleto, trajetória política em tempo integral desde a liderança estudantil, auxílio vitalício de ex-presidentes pela lei chilena e o anúncio do ICRICT de 18 de novembro de 2026. A dose enfraquecida é a incoerência observável, não uma alegação privada. O reconhecimento de padrões é o objetivo. O quadro da arquitetura da hipocrisia privilegia evidência antes de narrativa.",
+    "reels": [
+      {
+        "n": "Infecte-se primeiro",
+        "hook": "Não se constroem anticorpos sem o patógeno.",
+        "next": "A seguir: a microdose.",
+        "stamp": "Aviso prévio ativado.",
+        "l": [
+          {
+            "d": "calmo",
+            "m": "calm",
+            "s": "O corpo aprende ao encontrar um vírus enfraquecido. A mente funciona do mesmo jeito.",
+            "log": ["método = inoculação_psicológica", "fonte = McGuire 1961 → Roozenbeek & van der Linden 2022"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Estamos prestes a dar a você uma dose controlada de uma infecção retórica comum. Não a força total. Apenas o suficiente para levantar a defesa.",
+            "log": ["tipo_de_dose = baseada_em_técnicas", "objetivo = reconhecimento_de_padrões"],
+            "h": 1400
+          },
+          {
+            "d": "para a câmera",
+            "m": "flat",
+            "s": "O exemplo é registro público. Nenhuma alegação privada. A infecção é a lacuna, não a pessoa.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "A microdose",
+        "hook": "Alta alegação moral. Zero trabalho de mercado.",
+        "next": "A seguir: identifique a técnica.",
+        "stamp": "Forma enfraquecida da técnica.",
+        "l": [
+          {
+            "d": "segurando o CV",
+            "s": "Coluna da esquerda: os trabalhadores geram a riqueza. Coluna da direita: British School, direito incompleto, política em tempo integral desde o início dos vinte, auxílio vitalício aos quarenta.",
+            "log": ["carreira = líder_estudantil → deputado → presidente", "histórico_de_trabalho_de_mercado = nenhum"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "A infecção não é a ideia tributária. A infecção é a lacuna não examinada entre a linguagem do trabalho e a história real do trabalho.",
+            "log": ["entrada_no_icrict = 18 nov. 2026", "auxílio = vitalício", "idade_na_saída = 40"],
+            "h": 1400
+          },
+          {
+            "d": "impassível",
+            "m": "flat",
+            "s": "Damos a você a lacuna na sua forma mais fraca para que pratique vê-la. Essa é a microdose.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Identifique a técnica",
+        "hook": "Nomeie-a antes que ela nomeie você.",
+        "next": "A seguir: gere a contra.",
+        "stamp": "Exercício de reconhecimento de técnicas.",
+        "l": [
+          {
+            "d": "observando o padrão",
+            "s": "Observe a elevação moral de um grupo ao qual o orador nunca pertenceu. Observe a separação limpa entre a virtude proclamada e a vida vivida.",
+            "log": ["técnica_01 = grandiloquência_moral", "técnica_02 = enquadramento_seletivo"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Observe a implicação de que questionar a lacuna é um ataque à própria virtude. Esses movimentos aparecem em outras narrativas protegidas.",
+            "log": ["técnica_03 = proteção_narrativa", "técnica_04 = escudo_de_identidade"],
+            "h": 1300
+          },
+          {
+            "d": "para a câmera",
+            "m": "flat",
+            "s": "Pratique neste para reconhecê-los em outros lugares. Lado esquerdo, lado direito, qualquer lado. A técnica é a mesma.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Gere a contra",
+        "hook": "O anticorpo é uma pergunta.",
+        "next": "A seguir: doses de reforço.",
+        "stamp": "Prática de defesa ativa.",
+        "l": [
+          {
+            "d": "segurando o espelho",
+            "s": "O primeiro anticorpo é simples: a mesma alegação sobreviveria se o próprio registro do orador fosse colocado ao lado?",
+            "log": ["defesa_01 = espelho_de_responsabilização"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "O segundo: a retórica exige que a audiência ignore a biografia? O terceiro: este orador aceitaria a mesma lacuna em um oponente?",
+            "log": ["defesa_02 = valores_vs_conduta", "defesa_03 = teste_de_reciprocidade"],
+            "h": 1400
+          },
+          {
+            "d": "em voz baixa",
+            "m": "flat",
+            "s": "Você não precisa rejeitar a política. Você só precisa recusar a incoerência sem proteção.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Doses de reforço",
+        "hook": "Imunidade não é um evento único.",
+        "next": "Continue praticando.",
+        "stamp": "Protocolo de manutenção.",
+        "l": [
+          {
+            "d": "calmo",
+            "m": "calm",
+            "s": "Uma exposição desvanece. A prática curta repetida não. Aplique o mesmo método da microdose a qualquer alta alegação moral que chegue com uma biografia protegida.",
+            "log": ["status = inoculado", "próxima_ação = praticar_em_novos_casos"],
+            "h": 1400
+          },
+          {
+            "s": "Lado esquerdo, lado direito, qualquer lado. A técnica é a mesma. O objetivo não é o cinismo. O objetivo é o reconhecimento de padrões que funciona nas duas direções.",
+            "log": ["proteção_cruzada = sim", "risco_de_cinismo = monitorado"],
+            "h": 1300
+          },
+          {
+            "d": "sorriso leve",
+            "s": "Agora você recebeu a forma enfraquecida. Use-a. Guarde as datas. Guarde as declarações. Deixe o registro falar.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "sr": {
+    "title": "Ментална вакцина",
+    "sub": "Том I · Пет релова · Психолошка инокулација · Коришћење инфекције за изградњу имунитета.<br>Притисни play.",
+    "badge": "ЛАБОРАТОРИЈА",
+    "name": "Инокулатор",
+    "pause": "Пауза",
+    "resume": "Настави",
+    "replay": "Понови",
+    "playAll": "Пусти свих пет",
+    "fine": "Све биографске и институционалне чињенице коришћене као микродоза потичу из јавних записа: похађање British School, непотпуна диплома права, пуним радним временом политичка каријера од студентског вођства, доживотна накнада за бивше председнике по чилеанском праву и најава ICRICT од 18. новембра 2026. Ослабљена доза је видљива недоследност, а не приватна оптужба. Препознавање образаца је циљ. Оквир архитектуре лицемерја даје предност доказу пре наратива.",
+    "reels": [
+      {
+        "n": "Прво зарази себе",
+        "hook": "Не можеш изградити антитела без патогена.",
+        "next": "Следеће: микродоза.",
+        "stamp": "Претходно упозорење активирано.",
+        "l": [
+          {
+            "d": "мирно",
+            "m": "calm",
+            "s": "Тело учи сусретом са ослабљеним вирусом. Ум функционише исто.",
+            "log": ["метод = психолошка_инокулација", "извор = McGuire 1961 → Roozenbeek & van der Linden 2022"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Управо ћемо ти дати контролисану дозу уобичајене реторичке инфекције. Не пуну снагу. Довољно да се подигне одбрана.",
+            "log": ["тип_дозе = заснован_на_техникама", "циљ = препознавање_образаца"],
+            "h": 1400
+          },
+          {
+            "d": "у камеру",
+            "m": "flat",
+            "s": "Пример је јавни запис. Без приватних тврдњи. Инфекција је јаз, не особа.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Микродоза",
+        "hook": "Висок морални захтев. Нула тржишног рада.",
+        "next": "Следеће: уочи технику.",
+        "stamp": "Ослабљена форма технике.",
+        "l": [
+          {
+            "d": "држи CV",
+            "s": "Лева колона: радници стварају богатство. Десна колона: British School, незавршено право, политика пуним радним временом од раних двадесетих, доживотна накнада са четрдесет.",
+            "log": ["каријера = студентски_лидер → посланик → председник", "историја_тржишног_рада = нема"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Инфекција није пореска идеја. Инфекција је неиспитани јаз између језика рада и стварне радне историје.",
+            "log": ["придруживање_icrict = 18. нов. 2026.", "накнада = доживотна", "узраст_при_изласку = 40"],
+            "h": 1400
+          },
+          {
+            "d": "без израза",
+            "m": "flat",
+            "s": "Дајемо ти јаз у његовој најслабијој форми да би увежбао да га видиш. То је микродоза.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Уочи технику",
+        "hook": "Именуј је пре него што она именује тебе.",
+        "next": "Следеће: створи противмеру.",
+        "stamp": "Вежба препознавања техника.",
+        "l": [
+          {
+            "d": "посматра образац",
+            "s": "Пази на морално уздизање групе којој говорник никада није припадао. Пази на чисто раздвајање прокламоване врлине од проживљеног живота.",
+            "log": ["техника_01 = морална_грандиозност", "техника_02 = селективно_уоквиравање"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Пази на импликацију да је преиспитивање јаза напад на саму врлину. Ови потези се појављују у другим заштићеним наративима.",
+            "log": ["техника_03 = наративна_заштита", "техника_04 = штит_идентитета"],
+            "h": 1300
+          },
+          {
+            "d": "у камеру",
+            "m": "flat",
+            "s": "Вежбај на овоме да би их препознао другде. Лева страна, десна страна, било која страна. Техника је иста.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Створи противмеру",
+        "hook": "Антитело је питање.",
+        "next": "Следеће: допунске дозе.",
+        "stamp": "Практика активне одбране.",
+        "l": [
+          {
+            "d": "држи огледало",
+            "s": "Прво антитело је једноставно: да ли би иста тврдња преживела када би се поред ставио сопствени запис говорника?",
+            "log": ["одбрана_01 = огледало_одговорности"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Друго: да ли реторика захтева да публика игнорише биографију? Треће: да ли би овај говорник прихватио идентичан јаз код противника?",
+            "log": ["одбрана_02 = вредности_наспрам_понашања", "одбрана_03 = тест_узајамности"],
+            "h": 1400
+          },
+          {
+            "d": "тихо",
+            "m": "flat",
+            "s": "Не мораш одбацити политику. Само мораш одбити незаштићену недоследност.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Допунске дозе",
+        "hook": "Имунитет није једнократни догађај.",
+        "next": "Настави да вежбаш.",
+        "stamp": "Протокол одржавања.",
+        "l": [
+          {
+            "d": "мирно",
+            "m": "calm",
+            "s": "Једна изложеност бледи. Понављана кратка пракса не. Примени исти метод микродозе на сваки висок морални захтев који долази са заштићеном биографијом.",
+            "log": ["статус = вакцинисан", "следећа_радња = вежбати_на_новим_случајевима"],
+            "h": 1400
+          },
+          {
+            "s": "Лева страна, десна страна, било која страна. Техника је иста. Циљ није цинизам. Циљ је препознавање образаца које функционише у оба смера.",
+            "log": ["унакрсна_заштита = да", "ризик_од_цинизма = надгледан"],
+            "h": 1300
+          },
+          {
+            "d": "благи осмех",
+            "s": "Сада си добио ослабљену форму. Искористи је. Сачувај датуме. Сачувај изјаве. Пусти запис да говори.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "la": {
+    "title": "Vaccinum mentale",
+    "sub": "Volumen I · Quinque partes · Inoculatio psychologica · Infirmitate uti ad immunitatem aedificandam.<br>Preme ludere.",
+    "badge": "LABORATORIUM",
+    "name": "Inoculator",
+    "pause": "Pausa",
+    "resume": "Perge",
+    "replay": "Iterum",
+    "playAll": "Omnes quinque ludere",
+    "fine": "Omnia facta biographica et institutionis quae ut microdosis adhibentur ex tabulis publicis petita sunt: schola Britannica, studium iuris imperfectum, cursus politicus plenus ab ductu studentium, subsidium perpetuum pro praesidentibus superioribus lege Chilensi, et nuntius ICRICT die 18 Novembris 2026. Dosis infirmata est inconstantia observabilis, non accusatio privata. Recognitio exempli finis est. Forma architecturae hypocrisis anteponit probationem narrationi.",
+    "reels": [
+      {
+        "n": "Te ipsum prius infice",
+        "hook": "Sine pathogeno anticorpora aedificare non potes.",
+        "next": "Deinde: microdosis.",
+        "stamp": "Praemonitio activata.",
+        "l": [
+          {
+            "d": "tranquille",
+            "m": "calm",
+            "s": "Corpus discit virus infirmatum obvium eundo. Mens eodem modo operatur.",
+            "log": ["methodus = inoculatio_psychologica", "fons = McGuire 1961 → Roozenbeek & van der Linden 2022"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Mox tibi dosis moderata infectionis rhetoricae vulgaris dabitur. Non plena vis. Tantum quantum ad defensionem excitandam.",
+            "log": ["genus_dosis = technicis_nixum", "finis = recognitio_exempli"],
+            "h": 1400
+          },
+          {
+            "d": "ad cameram",
+            "m": "flat",
+            "s": "Exemplum tabula publica est. Nullae privatae affirmationes. Infectio lacuna est, non persona.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Microdosis",
+        "hook": "Alta postulatio moralis. Labor mercatus nullus.",
+        "next": "Deinde: technicam animadverte.",
+        "stamp": "Forma infirmata technicae.",
+        "l": [
+          {
+            "d": "curriculum tenet",
+            "s": "Columna sinistra: operarii divitias gignunt. Columna dextra: schola Britannica, ius imperfectum, politica plena ab initio viginti annorum, subsidium perpetuum quadragesimo anno.",
+            "log": ["cursus = dux_studentium → legatus → praeses", "historia_laboris_mercatus = nulla"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Infectio non est idea tributi. Infectio est lacuna non examinata inter sermonem laboris et veram historiam laboris.",
+            "log": ["aditus_icrict = 18 Nov 2026", "subsidium = perpetuum", "aetas_exitus = 40"],
+            "h": 1400
+          },
+          {
+            "d": "vultu immoto",
+            "m": "flat",
+            "s": "Lacunam in forma infirmissima tibi damus ut eam videre exercearis. Ea est microdosis.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Technicam animadverte",
+        "hook": "Nomina eam antequam te nominet.",
+        "next": "Deinde: contrarium gigne.",
+        "stamp": "Exercitatio recognitionis technicarum.",
+        "l": [
+          {
+            "d": "exemplum observat",
+            "s": "Attende elevationem moralem gregis quem orator numquam iniit. Attende separationem puram inter virtutem praedicatam et vitam actam.",
+            "log": ["technica_01 = iactantia_moralis", "technica_02 = circumscriptio_selectiva"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Attende implicationem quaestionem lacunae esse impugnationem ipsius virtutis. Hi motus in aliis narrationibus protectis apparent.",
+            "log": ["technica_03 = protectio_narrativa", "technica_04 = scutum_identitatis"],
+            "h": 1300
+          },
+          {
+            "d": "ad cameram",
+            "m": "flat",
+            "s": "In hoc exerce ut ea alibi agnoscas. Latus sinistrum, latus dextrum, quodlibet latus. Technica eadem est.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Contrarium gigne",
+        "hook": "Anticorpus quaestio est.",
+        "next": "Deinde: doses confirmantes.",
+        "stamp": "Practica defensionis activae.",
+        "l": [
+          {
+            "d": "speculum tenet",
+            "s": "Primum anticorpus simplex est: num eadem affirmatio superesset si tabula oratoris propria iuxta poneretur?",
+            "log": ["defensio_01 = speculum_rationis_reddendae"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Secundum: num rhetorica postulat ut auditores biographiam neglegant? Tertium: num hic orator identicam lacunam apud adversarium acciperet?",
+            "log": ["defensio_02 = valores_contra_mores", "defensio_03 = probatio_mutuitatis"],
+            "h": 1400
+          },
+          {
+            "d": "submisse",
+            "m": "flat",
+            "s": "Non debes politicam reicere. Tantum debes inconstantiam non protectam recusare.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Doses confirmantes",
+        "hook": "Immunitas non est eventus unicus.",
+        "next": "Perge exercere.",
+        "stamp": "Protocollum sustentationis.",
+        "l": [
+          {
+            "d": "tranquille",
+            "m": "calm",
+            "s": "Una expositio evanescit. Brevis practica repetita non evanescit. Eundem modum microdosis adhibe ad quamlibet altam postulationem moralem quae cum biographia protecta venit.",
+            "log": ["status = inoculatus", "actio_sequens = exercere_in_novis_casibus"],
+            "h": 1400
+          },
+          {
+            "s": "Latus sinistrum, latus dextrum, quodlibet latus. Technica eadem est. Finis non est cynismus. Finis est recognitio exempli quae in utramque partem valet.",
+            "log": ["protectio_cruciata = ita", "periculum_cynismi = observatum"],
+            "h": 1300
+          },
+          {
+            "d": "subrisus parvus",
+            "s": "Nunc formam infirmatam accepisti. Utere ea. Serva dies. Serva sententias. Sine tabulam loqui.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  }
+}

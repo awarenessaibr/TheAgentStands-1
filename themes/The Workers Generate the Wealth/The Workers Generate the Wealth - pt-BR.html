@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Os trabalhadores geram a riqueza</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+:root{--bg:#e4eeea;--fg:#13231d;--mute:#53706a;--btn:#fff;--line:#b6cbc3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0f1815;--fg:#e6f1ed;--mute:#8fa9a1;--btn:#192622;--line:#2d423b}}
+:root[data-theme="dark"]{--bg:#0f1815;--fg:#e6f1ed;--mute:#8fa9a1;--btn:#192622;--line:#2d423b}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Barlow Condensed",system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;padding:20px 14px 32px;min-height:100vh}
+h1{font-size:clamp(28px,6vw,40px);margin:0 0 4px;font-weight:700;text-align:center}
+.sub{color:var(--mute);font-size:18px;margin:0 0 16px;text-align:center}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:14px;max-width:760px}
+button{font:600 17px "Barlow Condensed",system-ui,sans-serif;background:var(--btn);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:7px 12px;cursor:pointer}
+button:focus-visible{outline:3px solid #ffb454;outline-offset:2px}
+button[aria-selected="true"]{background:#ffb454;color:#2a1a05;border-color:#ffb454}
+.ctl{display:flex;gap:8px;margin-top:14px;align-items:center;flex-wrap:wrap;justify-content:center}
+.ctl label{display:flex;gap:6px;align-items:center;font-size:17px;color:var(--mute)}
+.stage{--room:#1d1b24;--paper:#e9f2ee;--tag:#ffb454;--dim:#86a198;container-type:inline-size;position:relative;width:min(100%,360px);aspect-ratio:9/16;max-height:78vh;background:var(--room);border-radius:18px;overflow:hidden;color:var(--paper);box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.lamp{position:absolute;left:50%;top:0;width:90%;height:62%;transform:translateX(-50%);transform-origin:50% 0;background:radial-gradient(ellipse at 50% 0,rgba(255,225,170,.26),rgba(255,225,170,0) 70%);clip-path:polygon(42% 0,58% 0,100% 100%,0 100%);animation:sway 6s ease-in-out infinite}
+@keyframes sway{50%{transform:translateX(-50%) rotate(1.6deg)}}
+.bar{position:absolute;left:0;top:0;height:4px;width:0;background:var(--tag);transition:width .5s;z-index:5}
+.who{position:absolute;left:0;right:0;top:9%;display:flex;flex-direction:column;align-items:center;gap:2cqw}
+svg{width:30cqw;height:auto;overflow:visible}
+.head{fill:#243630;stroke:var(--paper);stroke-width:2.5}
+.eye{fill:var(--paper);transform-origin:center;transform-box:fill-box;animation:blink 4.4s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.brow{stroke:var(--paper);stroke-width:3;stroke-linecap:round;transition:transform .3s;transform-box:fill-box;transform-origin:center}
+svg[data-mood="up"] .brow{transform:translateY(-5px) rotate(-8deg)}
+svg[data-mood="up"] .brow.r{transform:translateY(-5px) rotate(8deg)}
+svg[data-mood="calm"] .mouth{d:path("M44 70 Q60 80 76 70")}
+.mouth{fill:none;stroke:var(--paper);stroke-width:3;stroke-linecap:round;d:path("M46 72 L74 72");transform-box:fill-box;transform-origin:center}
+svg.talk .mouth{animation:talk .22s infinite alternate}
+@keyframes talk{to{transform:scaleY(5)}}
+.badge{font:700 4.2cqw "Barlow Condensed";fill:#2a1a05}
+.name{font-size:4.6cqw;color:var(--dim)}
+.dir{font-family:"Special Elite",Georgia,serif;font-style:italic;font-size:3.9cqw;color:var(--dim);min-height:5cqw;text-align:center;padding:0 8cqw}
+.panel{position:absolute;left:6cqw;right:6cqw;top:47%;font:3.4cqw/1.5 ui-monospace,Menlo,Consolas,monospace;color:#ffd699;display:flex;flex-direction:column;gap:.3cqw}
+.panel div{opacity:0;animation:in .4s forwards}
+@keyframes in{to{opacity:1}}
+.cap{position:absolute;left:6cqw;right:6cqw;bottom:13%;font-family:"Special Elite",Georgia,serif;font-size:4.6cqw;line-height:1.36;display:flex;flex-direction:column;justify-content:flex-end;gap:2.4cqw;height:36%}
+.cap p{margin:0}
+.cap p.old{color:var(--dim);font-size:3.8cqw}
+.hook{position:absolute;inset:0;background:var(--room);display:flex;align-items:center;justify-content:center;text-align:center;padding:10cqw;font:700 12cqw/1.02 "Barlow Condensed";opacity:0;pointer-events:none;transition:opacity .35s;z-index:4}
+.hook.on{opacity:1}
+.tagwrap{position:absolute;left:0;right:0;top:34%;display:flex;justify-content:center;z-index:3;pointer-events:none}
+.tagc{background:var(--tag);color:#2a1a05;font:700 7.2cqw/1.05 "Barlow Condensed";padding:3cqw 6cqw;max-width:82cqw;border-radius:2cqw;transform:rotate(-4deg) scale(2.2);opacity:0}
+.tagc.on{animation:slam .35s cubic-bezier(.2,1.3,.4,1) forwards}
+@keyframes slam{to{transform:rotate(-4deg) scale(1);opacity:1}}
+.next{position:absolute;left:0;right:0;bottom:4%;text-align:center;font:600 5cqw "Barlow Condensed";color:var(--dim);opacity:0;transition:opacity .6s .8s}
+.next.on{opacity:1}
+.fine{max-width:360px;margin:14px 0 0;font-size:15px;color:var(--mute);text-align:center}
+@media (prefers-reduced-motion: reduce){.lamp,.eye,svg.talk .mouth{animation:none}.tagc.on{animation-duration:.01s}}
+</style>
+</head>
+<body>
+<h1>Os trabalhadores geram a riqueza</h1>
+<p class="sub">Volume I · Cinco reels · Uma comissão · Um auxílio vitalício.<br>Pressione reproduzir.</p>
+<div class="tabs" id="tabs" role="tablist"></div>
+
+<div class="stage" id="stage">
+  <div class="lamp"></div>
+  <div class="bar" id="bar"></div>
+  <div class="who">
+    <svg id="av" viewBox="0 0 120 100" data-mood="flat" aria-hidden="true">
+      <rect class="head" x="12" y="14" width="96" height="76" rx="18"/>
+      <line class="brow" x1="30" y1="32" x2="48" y2="32"/><line class="brow r" x1="72" y1="32" x2="90" y2="32"/>
+      <rect class="eye" x="34" y="42" width="12" height="12" rx="3"/><rect class="eye" x="74" y="42" width="12" height="12" rx="3"/>
+      <path class="mouth"/>
+      <rect x="26" y="-2" width="68" height="16" rx="3" fill="#ffb454"/><text class="badge" x="60" y="10" text-anchor="middle">O REGISTRO</text>
+    </svg>
+    <div class="name">O observador</div>
+    <div class="dir" id="dir"></div>
+  </div>
+  <div class="panel" id="panel"></div>
+  <div class="cap" id="cap" aria-live="polite"></div>
+  <div class="tagwrap"><div class="tagc" id="tag"></div></div>
+  <div class="next" id="next"></div>
+  <div class="hook" id="hook"></div>
+</div>
+
+<div class="ctl">
+  <button id="pp">Pausar</button>
+  <button id="re">Repetir</button>
+  <label><input type="checkbox" id="all"> Reproduzir os cinco</label>
+</div>
+
+<p class="fine">Todos os fatos biográficos e institucionais são extraídos de registros públicos: frequência ao British School, curso de direito incompleto, trajetória política em tempo integral desde a liderança estudantil, auxílio vitalício de ex-presidente segundo a lei chilena, e o anúncio do ICRICT de 18 de novembro de 2026. A estrutura da arquitetura da hipocrisia privilegia o comportamento público observável e os registros verificáveis. A observação de padrões não é prova de intenção.</p>
+
+<script>
+const R=[
+{n:"Diga de novo. Devagar.",hook:"Os trabalhadores geram a riqueza.",next:"A seguir: a auditoria moral.",stamp:"Trajetória: apenas política.",
+ l:[{d:"lendo a declaração",s:"A desigualdade extrema não é uma lei da natureza. O valor do trabalho deve ser compartilhado de forma justa entre os trabalhadores que geram a riqueza.",log:["fonte = anúncio do ICRICT 18 nov 2026","orador = ex-presidente"],h:1400},
+    {m:"up",s:"Diga de novo. Devagar. Quem, exatamente, gerou a riqueza que agora se propõe redistribuir?",log:["empregos_setor_privado = 0","diploma_profissional = incompleto"],h:1300},
+    {d:"para a câmera",m:"flat",s:"Política estudantil. Deputado. Presidente. Auxílio vitalício aos quarenta. O registro é público. A pergunta continua em aberto.",h:1100}]},
+{n:"A auditoria moral",hook:"Retórica elevada. Zero trabalho de mercado.",next:"A seguir: narrativa versus realidade.",stamp:"Resultado da auditoria: incoerência.",
+ l:[{d:"segurando o currículo",s:"Coluna esquerda: os ricos devem pagar os impostos correspondentes. Coluna direita: British School, curso de direito incompleto, política em tempo integral desde o início dos vinte anos.",log:["carreira = líder_estudantil → deputado → presidente","histórico_trabalho_mercado = nenhum"],h:1300},
+    {m:"up",s:"A auditoria não pergunta se a ideia tributária é boa. Pergunta se o auditor viveu o padrão que agora exige.",log:["auxílio_vitalício = sim","idade_ao_sair = 40"],h:1400},
+    {d:"sem expressão",m:"flat",s:"A coerência é o único teste aplicado. Os números são públicos. O silêncio em torno deles é o dado.",h:1100}]},
+{n:"Narrativa vs realidade",hook:"História preferida. História documentada.",next:"A seguir: o espelho da responsabilidade.",stamp:"Status da contradição: não resolvido.",
+ l:[{d:"tela dividida",s:"Trilha narrativa: falo pelos produtores. Trilha da realidade: consumidor vitalício do salário político. Pai na ENAP. Escola particular. Diploma incompleto.",log:["história_preferida = voz dos trabalhadores","história_documentada = apenas sistema político"],h:1400},
+    {m:"up",s:"O anúncio da comissão repete a frase dos trabalhadores. O dossiê biográfico não contém um único emprego no setor privado.",log:["entrada_icrict = 18 nov 2026","setor_privado = 0"],h:1300},
+    {d:"em voz baixa",m:"flat",s:"As duas afirmações podem conviver. Apenas uma delas é a história preferida. A outra é o registro.",h:1100}]},
+{n:"O espelho da responsabilidade",hook:"Você aceitaria o mesmo escrutínio?",next:"A seguir: o ciclo completo de proteção.",stamp:"Teste de coerência: falhou.",
+ l:[{d:"segurando o espelho",s:"Você aceitaria o mesmo escrutínio sobre quem gera valor que exige dos outros?",log:["princípio = os trabalhadores geram a riqueza","sujeito = o falante"],h:1300},
+    {m:"up",s:"O auxílio vitalício aparece enquanto o falante continua falando em compartilhar a riqueza que os trabalhadores geram. O valor é público segundo o estatuto dos ex-presidentes.",log:["auxílio = vitalício","idade_de_início = 40"],h:1400},
+    {d:"para a câmera",m:"flat",s:"A próxima pergunta é simples. O princípio se aplica quando o sujeito é o falante?",h:1000}]},
+{n:"Ciclo de proteção narrativa",hook:"Sete etapas. Um anúncio.",next:"Guarde o registro.",stamp:"O ciclo é observável.",
+ l:[{d:"calma",m:"calm",s:"Construção de identidade: eu sou quem fala pelos trabalhadores. Estabelecimento narrativo: o vídeo do ICRICT. Reforço social: as citações de boas-vindas.",log:["etapas_01_03 = identidade + narrativa + reforço"],h:1400},
+    {s:"Contradição: o registro biográfico. Resposta defensiva: silêncio ou reformulação. Pressão social: rotular os críticos. Restauração narrativa: reafirmar a imagem preferida.",log:["etapas_04_07 = contradição → restauração"],h:1300},
+    {d:"pequeno sorriso",s:"O ciclo é observável. A questão é se ele pode se fechar sem que a contradição seja respondida. Guarde as datas. Guarde as declarações. Deixe o registro falar.",h:1100}]}
+];
+
+const $=id=>document.getElementById(id);
+const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let run=0,paused=false,cur=0;
+const tabs=R.map((r,i)=>{const b=document.createElement("button");b.textContent=(i+1)+" "+r.n;b.setAttribute("role","tab");b.onclick=()=>play(i);$("tabs").append(b);return b});
+$("pp").onclick=()=>{paused=!paused;$("pp").textContent=paused?"Retomar":"Pausar"};
+$("re").onclick=()=>play(cur);
+async function play(i){
+  cur=i;const me=++run;paused=false;$("pp").textContent="Pausar";
+  tabs.forEach((t,k)=>t.setAttribute("aria-selected",k===i));
+  const r=R[i],cap=$("cap"),pan=$("panel"),av=$("av");
+  cap.innerHTML="";pan.innerHTML="";$("dir").textContent="";$("tag").classList.remove("on");$("next").classList.remove("on");
+  $("bar").style.width="0";av.dataset.mood="flat";av.classList.remove("talk");
+  const w=async ms=>{let e=0;while(e<ms||paused){await new Promise(x=>setTimeout(x,40));if(me!==run)throw 0;if(!paused)e+=40}};
+  try{
+    $("hook").textContent=r.hook;$("hook").classList.add("on");await w(1900);$("hook").classList.remove("on");await w(400);
+    for(let k=0;k<r.l.length;k++){
+      const L=r.l[k];$("dir").textContent=L.d?"("+L.d+")":"";if(L.m)av.dataset.mood=L.m;
+      if(L.log)pan.innerHTML="";
+      (L.log||[]).forEach(t=>{const d=document.createElement("div");d.textContent="> "+t;pan.append(d)});
+      const ps=cap.querySelectorAll("p");ps.forEach((p,j)=>{if(j<ps.length-1)p.remove();else p.classList.add("old")});
+      const p=document.createElement("p");cap.append(p);av.classList.add("talk");
+      for(const ch of L.s){p.textContent+=ch;await w(rm?0:24)}
+      av.classList.remove("talk");$("bar").style.width=((k+1)/(r.l.length+1)*100)+"%";await w(L.h);
+    }
+    $("tag").textContent=r.stamp;$("tag").classList.add("on");$("next").textContent=r.next;$("next").classList.add("on");$("bar").style.width="100%";
+    await w(3800);
+    if($("all").checked&&i<R.length-1)play(i+1);
+  }catch(e){}
+}
+play(0);
+</script>
+</body>
+</html>

@@ -1,0 +1,1422 @@
+{
+  "de": {
+    "title": "Die Arbeiter erzeugen den Reichtum",
+    "sub": "Band I · Fünf Reels · Eine Kommission · Eine lebenslange Zuwendung.<br>Drücke Play.",
+    "observer": "Der Beobachter",
+    "recordBadge": "DIE AKTE",
+    "pause": "Pause",
+    "resume": "Fortsetzen",
+    "replay": "Wiederholen",
+    "playAll": "Alle fünf abspielen",
+    "fine": "Alle biografischen und institutionellen Fakten stammen aus öffentlichen Aufzeichnungen: British-School-Besuch, unvollständiger Juraabschluss, Vollzeit-Politiklaufbahn ab studentischer Führung, lebenslange Ex-Präsidentenrente nach chilenischem Recht und die ICRICT-Ankündigung vom 18. November 2026. Der Rahmen der Heuchelei-Architektur privilegiert beobachtbares öffentliches Verhalten und überprüfbare Akten. Musterbeobachtung ist kein Beweis für Absicht.",
+    "reels": [
+      {
+        "n": "Sag es noch einmal. Langsam.",
+        "hook": "Die Arbeiter erzeugen den Reichtum.",
+        "next": "Weiter: das Moral-Audit.",
+        "stamp": "Karriereweg: nur Politik.",
+        "l": [
+          {
+            "d": "liest die Aussage",
+            "s": "Extreme Ungleichheit ist kein Naturgesetz. Der Wert der Arbeit muss fair unter den Arbeitern geteilt werden, die den Reichtum erzeugen.",
+            "log": ["Quelle = ICRICT-Ankündigung 18. Nov. 2026", "Sprecher = ehemaliger Präsident"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Sag es noch einmal. Langsam. Wer genau hat den Reichtum erzeugt, der jetzt umverteilt werden soll?",
+            "log": ["Arbeitsplätze_im_Privatsektor = 0", "Berufsabschluss = unvollständig"],
+            "h": 1300
+          },
+          {
+            "d": "zur Kamera",
+            "m": "flat",
+            "s": "Studentenpolitik. Abgeordneter. Präsident. Lebenslange Zuwendung mit vierzig. Die Akten sind öffentlich. Die Frage bleibt offen.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Das Moral-Audit",
+        "hook": "Große Rhetorik. Null Marktarbeit.",
+        "next": "Weiter: Erzählung gegen Realität.",
+        "stamp": "Audit-Ergebnis: Widersprüchlichkeit.",
+        "l": [
+          {
+            "d": "hält den Lebenslauf",
+            "s": "Linke Spalte: Die Reichen müssen die entsprechenden Steuern zahlen. Rechte Spalte: British School, unvollständiger Juraabschluss, Vollzeitpolitik seit Anfang zwanzig.",
+            "log": ["Laufbahn = Studentenführer → Abgeordneter → Präsident", "Erwerbsarbeitsgeschichte = keine"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Das Audit fragt nicht, ob die Steueridee gut ist. Es fragt, ob der Prüfer den Maßstab gelebt hat, den er jetzt durchsetzt.",
+            "log": ["lebenslange_Zuwendung = ja", "Alter_beim_Ausstieg = 40"],
+            "h": 1400
+          },
+          {
+            "d": "mit todernster Miene",
+            "m": "flat",
+            "s": "Konsistenz ist der einzige angewandte Test. Die Zahlen sind öffentlich. Das Schweigen um sie herum ist der Datenpunkt.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Erzählung vs. Realität",
+        "hook": "Bevorzugte Geschichte. Dokumentierte Historie.",
+        "next": "Weiter: der Rechenschaftsspiegel.",
+        "stamp": "Widerspruchsstatus: ungelöst.",
+        "l": [
+          {
+            "d": "geteilter Bildschirm",
+            "s": "Erzählspur: Ich spreche für die Produzenten. Realitätsspur: lebenslanger Konsument des politischen Lohns. Vater bei ENAP. Privatschule. Unvollständiger Abschluss.",
+            "log": ["bevorzugte_Geschichte = Stimme der Arbeiter", "dokumentierte_Historie = nur politisches System"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Die Kommissionsankündigung wiederholt die Arbeiterzeile. Die biografische Akte enthält keinen einzigen Privatsektor-Job.",
+            "log": ["icrict_beitritt = 18. Nov. 2026", "privatsektor = 0"],
+            "h": 1300
+          },
+          {
+            "d": "leise",
+            "m": "flat",
+            "s": "Beide Aussagen können nebeneinander stehen. Nur eine von ihnen ist die bevorzugte Geschichte. Die andere ist die Akte.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Der Rechenschaftsspiegel",
+        "hook": "Würdest du dieselbe Prüfung akzeptieren?",
+        "next": "Weiter: der vollständige Schutzzyklus.",
+        "stamp": "Konsistenzprüfung: nicht bestanden.",
+        "l": [
+          {
+            "d": "hält den Spiegel",
+            "s": "Würdest du dieselbe Prüfung akzeptieren, wer Wert erzeugt, die du von anderen verlangst?",
+            "log": ["Prinzip = Arbeiter erzeugen den Reichtum", "Subjekt = der Sprecher"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Die lebenslange Zuwendung erscheint, während der Sprecher weiter davon redet, den Reichtum zu teilen, den Arbeiter erzeugen. Die Zahl ist nach dem estatuto de expresidentes öffentlich.",
+            "log": ["Zuwendung = lebenslang", "Startalter = 40"],
+            "h": 1400
+          },
+          {
+            "d": "zur Kamera",
+            "m": "flat",
+            "s": "Die nächste Frage ist einfach. Gilt das Prinzip, wenn das Subjekt der Sprecher ist?",
+            "h": 1000
+          }
+        ]
+      },
+      {
+        "n": "Der narrative Schutzzyklus",
+        "hook": "Sieben Stufen. Eine Ankündigung.",
+        "next": "Bewahre die Akten.",
+        "stamp": "Der Zyklus ist beobachtbar.",
+        "l": [
+          {
+            "d": "ruhig",
+            "m": "calm",
+            "s": "Identitätskonstruktion: Ich bin derjenige, der für die Arbeiter spricht. Narrative Etablierung: das ICRICT-Video. Soziale Verstärkung: die Willkommenszitate.",
+            "log": ["Stufen_01_03 = Identität + Narrativ + Verstärkung"],
+            "h": 1400
+          },
+          {
+            "s": "Widerspruch: die biografische Akte. Abwehrreaktion: Schweigen oder Umdeutung. Sozialer Druck: Etikettierung von Kritikern. Narrative Wiederherstellung: das bevorzugte Bild wird erneut behauptet.",
+            "log": ["Stufen_04_07 = Widerspruch → Wiederherstellung"],
+            "h": 1300
+          },
+          {
+            "d": "leichtes Lächeln",
+            "s": "Der Zyklus ist beobachtbar. Die Frage ist, ob er sich schließen darf, ohne dass der Widerspruch beantwortet wird. Behalte die Daten. Behalte die Aussagen. Lass die Akte sprechen.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "nl": {
+    "title": "De arbeiders genereren de rijkdom",
+    "sub": "Deel I · Vijf reels · Eén commissie · Eén levenslange toelage.<br>Druk op play.",
+    "observer": "De waarnemer",
+    "recordBadge": "HET DOSSIER",
+    "pause": "Pauze",
+    "resume": "Hervatten",
+    "replay": "Opnieuw",
+    "playAll": "Alle vijf afspelen",
+    "fine": "Alle biografische en institutionele feiten komen uit openbare registers: bezoek aan de British School, onvoltooide rechtenstudie, voltijdse politieke loopbaan vanaf studentenleiderschap, levenslange toelage voor ex-presidenten volgens Chileens recht en de ICRICT-aankondiging van 18 november 2026. Het kader van de architectuur van hypocrisie bevoorrecht waarneembaar openbaar gedrag en verifieerbare dossiers. Patroonwaarneming is geen bewijs van intentie.",
+    "reels": [
+      {
+        "n": "Zeg het nog eens. Langzaam.",
+        "hook": "De arbeiders genereren de rijkdom.",
+        "next": "Volgende: de moraal-audit.",
+        "stamp": "Carrièrepad: alleen politiek.",
+        "l": [
+          {
+            "d": "leest de verklaring",
+            "s": "Extreme ongelijkheid is geen natuurwet. De waarde van werk moet eerlijk worden gedeeld onder de arbeiders die de rijkdom genereren.",
+            "log": ["bron = ICRICT-aankondiging 18 nov. 2026", "spreker = voormalig president"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Zeg het nog eens. Langzaam. Wie precies heeft de rijkdom gegenereerd die nu herverdeeld moet worden?",
+            "log": ["banen_in_de_private_sector = 0", "beroepsdiploma = onvolledig"],
+            "h": 1300
+          },
+          {
+            "d": "naar de camera",
+            "m": "flat",
+            "s": "Studentenpolitiek. Volksvertegenwoordiger. President. Levenslange toelage op veertig. Het dossier is openbaar. De vraag blijft open.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "De moraal-audit",
+        "hook": "Grote retoriek. Nul marktarbeid.",
+        "next": "Volgende: verhaal versus realiteit.",
+        "stamp": "Auditresultaat: inconsistentie.",
+        "l": [
+          {
+            "d": "houdt het cv vast",
+            "s": "Linkerkolom: de rijken moeten de overeenkomstige belastingen betalen. Rechterkolom: British School, onvoltooide rechtenstudie, voltijdse politiek vanaf begin twintig.",
+            "log": ["loopbaan = studentenleider → volksvertegenwoordiger → president", "geschiedenis_van_loonarbeid = geen"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "De audit vraagt niet of het belastingidee goed is. Ze vraagt of de auditor de norm heeft geleefd die hij nu oplegt.",
+            "log": ["levenslange_toelage = ja", "leeftijd_bij_vertrek = 40"],
+            "h": 1400
+          },
+          {
+            "d": "met doodernstig gezicht",
+            "m": "flat",
+            "s": "Consistentie is de enige toegepaste test. De cijfers zijn openbaar. De stilte eromheen is de data.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Verhaal vs. realiteit",
+        "hook": "Voorkeursverhaal. Gedocumenteerde geschiedenis.",
+        "next": "Volgende: de verantwoordingsspiegel.",
+        "stamp": "Tegenstellingsstatus: onopgelost.",
+        "l": [
+          {
+            "d": "gesplitst scherm",
+            "s": "Verhaalspoor: ik spreek voor de producenten. Realiteitsspoor: levenslange consument van het politieke loon. Vader bij ENAP. Privéschool. Onvoltooide graad.",
+            "log": ["voorkeursverhaal = stem van de arbeiders", "gedocumenteerde_geschiedenis = alleen politiek systeem"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "De aankondiging van de commissie herhaalt de arbeidersregel. Het biografische dossier bevat geen enkele job in de private sector.",
+            "log": ["icrict_toetreding = 18 nov. 2026", "private_sector = 0"],
+            "h": 1300
+          },
+          {
+            "d": "zachtjes",
+            "m": "flat",
+            "s": "Beide uitspraken kunnen naast elkaar staan. Slechts één ervan is het voorkeursverhaal. Het andere is het dossier.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "De verantwoordingsspiegel",
+        "hook": "Zou je dezelfde controle aanvaarden?",
+        "next": "Volgende: de volledige beschermingscyclus.",
+        "stamp": "Consistentiecheck: gezakt.",
+        "l": [
+          {
+            "d": "houdt de spiegel vast",
+            "s": "Zou je dezelfde controle aanvaarden over wie waarde genereert, die je van anderen eist?",
+            "log": ["principe = arbeiders genereren de rijkdom", "subject = de spreker"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "De levenslange toelage verschijnt terwijl de spreker blijft praten over het delen van de rijkdom die arbeiders genereren. Het bedrag is openbaar volgens het estatuto de expresidentes.",
+            "log": ["toelage = levenslang", "startleeftijd = 40"],
+            "h": 1400
+          },
+          {
+            "d": "naar de camera",
+            "m": "flat",
+            "s": "De volgende vraag is eenvoudig. Geldt het principe wanneer het subject de spreker is?",
+            "h": 1000
+          }
+        ]
+      },
+      {
+        "n": "Narratieve beschermingscyclus",
+        "hook": "Zeven fasen. Eén aankondiging.",
+        "next": "Bewaar het dossier.",
+        "stamp": "De cyclus is waarneembaar.",
+        "l": [
+          {
+            "d": "kalm",
+            "m": "calm",
+            "s": "Identiteitsconstructie: ik ben degene die voor arbeiders spreekt. Narratieve vestiging: de ICRICT-video. Sociale versterking: de welkomstcitaten.",
+            "log": ["fasen_01_03 = identiteit + narratief + versterking"],
+            "h": 1400
+          },
+          {
+            "s": "Tegenstelling: het biografische dossier. Defensieve reactie: stilte of herkadering. Sociale druk: labelen van critici. Narratief herstel: het voorkeursbeeld wordt opnieuw bevestigd.",
+            "log": ["fasen_04_07 = tegenstelling → herstel"],
+            "h": 1300
+          },
+          {
+            "d": "kleine glimlach",
+            "s": "De cyclus is waarneembaar. De vraag is of hij mag sluiten zonder dat de tegenstelling wordt beantwoord. Bewaar de data. Bewaar de uitspraken. Laat het dossier spreken.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "title": "The Workers Generate the Wealth",
+    "sub": "Volume I · Five reels · One commission · One lifelong allowance.<br>Press play.",
+    "observer": "The observer",
+    "recordBadge": "THE RECORD",
+    "pause": "Pause",
+    "resume": "Resume",
+    "replay": "Replay",
+    "playAll": "Play all five",
+    "fine": "All biographical and institutional facts are drawn from public records: British School attendance, incomplete law degree, full-time political trajectory from student leadership, lifelong ex-presidential allowance under Chilean law, and the 18 November 2026 ICRICT announcement. The architecture of hypocrisy framework privileges observable public behaviour and verifiable records. Pattern observation is not proof of intent.",
+    "reels": [
+      {
+        "n": "Say It Again. Slowly.",
+        "hook": "The workers generate the wealth.",
+        "next": "Next: the morality audit.",
+        "stamp": "Career path: politics only.",
+        "l": [
+          {
+            "d": "reading the statement",
+            "s": "Extreme inequality is not a law of nature. The value of work must be shared fairly among the workers who generate the wealth.",
+            "log": ["source = ICRICT announcement 18 Nov 2026", "speaker = former president"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Say it again. Slowly. Who, exactly, generated the wealth now proposed for redistribution?",
+            "log": ["private_sector_jobs = 0", "professional_degree = incomplete"],
+            "h": 1300
+          },
+          {
+            "d": "to camera",
+            "m": "flat",
+            "s": "Student politics. Deputy. President. Lifelong allowance at forty. The record is public. The question remains open.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "The Morality Audit",
+        "hook": "High rhetoric. Zero market labour.",
+        "next": "Next: narrative versus reality.",
+        "stamp": "Audit result: inconsistency.",
+        "l": [
+          {
+            "d": "holding the CV",
+            "s": "Left column: the rich must pay the taxes that correspond. Right column: British School, unfinished law degree, full-time politics from the early twenties.",
+            "log": ["career = student_leader → deputy → president", "market_labour_history = none"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "The audit does not ask whether the tax idea is good. It asks whether the auditor has lived the standard he now enforces.",
+            "log": ["lifelong_allowance = yes", "age_at_exit = 40"],
+            "h": 1400
+          },
+          {
+            "d": "deadpan",
+            "m": "flat",
+            "s": "Consistency is the only test applied. The numbers are public. The silence around them is the data.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Narrative vs Reality",
+        "hook": "Preferred story. Documented history.",
+        "next": "Next: the accountability mirror.",
+        "stamp": "Contradiction status: unresolved.",
+        "l": [
+          {
+            "d": "split screen",
+            "s": "Narrative track: I speak for the producers. Reality track: lifelong consumer of the political wage. Father at ENAP. Private school. Incomplete degree.",
+            "log": ["preferred_story = voice of the workers", "documented_history = political system only"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "The commission announcement repeats the workers line. The biographical file does not contain a single private-sector job.",
+            "log": ["icrict_join = 18 Nov 2026", "private_sector = 0"],
+            "h": 1300
+          },
+          {
+            "d": "quietly",
+            "m": "flat",
+            "s": "Both statements can sit side by side. Only one of them is the preferred story. The other is the record.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "The Accountability Mirror",
+        "hook": "Would you accept the same scrutiny?",
+        "next": "Next: the full protection cycle.",
+        "stamp": "Consistency check: fail.",
+        "l": [
+          {
+            "d": "holding the mirror",
+            "s": "Would you accept the same scrutiny of who generates value that you demand of others?",
+            "log": ["principle = workers generate the wealth", "subject = the speaker"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "The lifelong allowance appears while the speaker continues talking about sharing the wealth workers generate. The figure is public under the estatuto de expresidentes.",
+            "log": ["allowance = lifelong", "starting_age = 40"],
+            "h": 1400
+          },
+          {
+            "d": "to camera",
+            "m": "flat",
+            "s": "The next question is simple. Does the principle apply when the subject is the speaker?",
+            "h": 1000
+          }
+        ]
+      },
+      {
+        "n": "Narrative Protection Cycle",
+        "hook": "Seven stages. One announcement.",
+        "next": "Keep the record.",
+        "stamp": "The cycle is observable.",
+        "l": [
+          {
+            "d": "calm",
+            "m": "calm",
+            "s": "Identity construction: I am the one who speaks for workers. Narrative establishment: the ICRICT video. Social reinforcement: the welcome quotes.",
+            "log": ["stages_01_03 = identity + narrative + reinforcement"],
+            "h": 1400
+          },
+          {
+            "s": "Contradiction: the biographical record. Defensive response: silence or reframing. Social pressure: labelling of critics. Narrative restoration: the preferred image reasserted.",
+            "log": ["stages_04_07 = contradiction → restoration"],
+            "h": 1300
+          },
+          {
+            "d": "small smile",
+            "s": "The cycle is observable. The question is whether it is allowed to close without the contradiction being answered. Keep the dates. Keep the statements. Let the record talk.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "es": {
+    "title": "Los trabajadores generan la riqueza",
+    "sub": "Volumen I · Cinco reels · Una comisión · Una asignación vitalicia.<br>Pulsa play.",
+    "observer": "El observador",
+    "recordBadge": "EL REGISTRO",
+    "pause": "Pausa",
+    "resume": "Reanudar",
+    "replay": "Repetir",
+    "playAll": "Reproducir los cinco",
+    "fine": "Todos los hechos biográficos e institucionales proceden de registros públicos: asistencia a la British School, carrera de derecho incompleta, trayectoria política a tiempo completo desde el liderazgo estudiantil, asignación vitalicia para expresidentes según la ley chilena y el anuncio del ICRICT del 18 de noviembre de 2026. El marco de la arquitectura de la hipocresía privilegia la conducta pública observable y los registros verificables. La observación de patrones no es prueba de intención.",
+    "reels": [
+      {
+        "n": "Dilo otra vez. Despacio.",
+        "hook": "Los trabajadores generan la riqueza.",
+        "next": "Siguiente: la auditoría moral.",
+        "stamp": "Trayectoria: solo política.",
+        "l": [
+          {
+            "d": "leyendo la declaración",
+            "s": "La desigualdad extrema no es una ley de la naturaleza. El valor del trabajo debe repartirse con justicia entre los trabajadores que generan la riqueza.",
+            "log": ["fuente = anuncio del ICRICT 18 nov. 2026", "orador = expresidente"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Dilo otra vez. Despacio. ¿Quién, exactamente, generó la riqueza que ahora se propone redistribuir?",
+            "log": ["empleos_sector_privado = 0", "título_profesional = incompleto"],
+            "h": 1300
+          },
+          {
+            "d": "a cámara",
+            "m": "flat",
+            "s": "Política estudiantil. Diputado. Presidente. Asignación vitalicia a los cuarenta. El registro es público. La pregunta sigue abierta.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "La auditoría moral",
+        "hook": "Retórica alta. Cero trabajo de mercado.",
+        "next": "Siguiente: relato versus realidad.",
+        "stamp": "Resultado: incoherencia.",
+        "l": [
+          {
+            "d": "sosteniendo el CV",
+            "s": "Columna izquierda: los ricos deben pagar los impuestos que correspondan. Columna derecha: British School, derecho inconcluso, política a tiempo completo desde los primeros veinte.",
+            "log": ["trayectoria = líder_estudiantil → diputado → presidente", "historial_de_trabajo_de_mercado = ninguno"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "La auditoría no pregunta si la idea fiscal es buena. Pregunta si el auditor ha vivido la norma que ahora impone.",
+            "log": ["asignación_vitalicia = sí", "edad_al_salir = 40"],
+            "h": 1400
+          },
+          {
+            "d": "con gesto impasible",
+            "m": "flat",
+            "s": "La coherencia es la única prueba aplicada. Los números son públicos. El silencio a su alrededor son los datos.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Relato vs. realidad",
+        "hook": "Historia preferida. Historia documentada.",
+        "next": "Siguiente: el espejo de la rendición de cuentas.",
+        "stamp": "Estado de contradicción: sin resolver.",
+        "l": [
+          {
+            "d": "pantalla dividida",
+            "s": "Pista del relato: hablo por los productores. Pista de la realidad: consumidor vitalicio del salario político. Padre en ENAP. Colegio privado. Título incompleto.",
+            "log": ["historia_preferida = voz de los trabajadores", "historia_documentada = solo sistema político"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "El anuncio de la comisión repite la frase sobre los trabajadores. El expediente biográfico no contiene un solo empleo en el sector privado.",
+            "log": ["incorporación_al_icrict = 18 nov. 2026", "sector_privado = 0"],
+            "h": 1300
+          },
+          {
+            "d": "en voz baja",
+            "m": "flat",
+            "s": "Ambas afirmaciones pueden convivir. Solo una de ellas es la historia preferida. La otra es el registro.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "El espejo de la rendición de cuentas",
+        "hook": "¿Aceptarías el mismo escrutinio?",
+        "next": "Siguiente: el ciclo completo de protección.",
+        "stamp": "Prueba de coherencia: fallida.",
+        "l": [
+          {
+            "d": "sosteniendo el espejo",
+            "s": "¿Aceptarías el mismo escrutinio sobre quién genera valor que exiges a los demás?",
+            "log": ["principio = los trabajadores generan la riqueza", "sujeto = el orador"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "La asignación vitalicia aparece mientras el orador sigue hablando de repartir la riqueza que generan los trabajadores. La cifra es pública según el estatuto de expresidentes.",
+            "log": ["asignación = vitalicia", "edad_de_inicio = 40"],
+            "h": 1400
+          },
+          {
+            "d": "a cámara",
+            "m": "flat",
+            "s": "La siguiente pregunta es simple. ¿Se aplica el principio cuando el sujeto es el orador?",
+            "h": 1000
+          }
+        ]
+      },
+      {
+        "n": "Ciclo de protección del relato",
+        "hook": "Siete etapas. Un anuncio.",
+        "next": "Conserva el registro.",
+        "stamp": "El ciclo es observable.",
+        "l": [
+          {
+            "d": "tranquilo",
+            "m": "calm",
+            "s": "Construcción de identidad: yo soy quien habla por los trabajadores. Establecimiento narrativo: el vídeo del ICRICT. Refuerzo social: las citas de bienvenida.",
+            "log": ["etapas_01_03 = identidad + narrativa + refuerzo"],
+            "h": 1400
+          },
+          {
+            "s": "Contradicción: el expediente biográfico. Respuesta defensiva: silencio o reformulación. Presión social: etiquetar a los críticos. Restauración narrativa: se reafirma la imagen preferida.",
+            "log": ["etapas_04_07 = contradicción → restauración"],
+            "h": 1300
+          },
+          {
+            "d": "sonrisa leve",
+            "s": "El ciclo es observable. La pregunta es si se le permite cerrarse sin que se responda a la contradicción. Conserva las fechas. Conserva las declaraciones. Deja hablar al registro.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "fr": {
+    "title": "Les travailleurs génèrent la richesse",
+    "sub": "Volume I · Cinq reels · Une commission · Une allocation à vie.<br>Appuyez sur play.",
+    "observer": "L’observateur",
+    "recordBadge": "LE DOSSIER",
+    "pause": "Pause",
+    "resume": "Reprendre",
+    "replay": "Rejouer",
+    "playAll": "Lire les cinq",
+    "fine": "Tous les faits biographiques et institutionnels proviennent de registres publics : scolarité à la British School, licence de droit inachevée, parcours politique à plein temps depuis le leadership étudiant, allocation viagère des anciens présidents en droit chilien et annonce de l’ICRICT du 18 novembre 2026. Le cadre de l’architecture de l’hypocrisie privilégie les comportements publics observables et les dossiers vérifiables. L’observation de schémas ne prouve pas l’intention.",
+    "reels": [
+      {
+        "n": "Redis-le. Lentement.",
+        "hook": "Les travailleurs génèrent la richesse.",
+        "next": "Ensuite : l’audit moral.",
+        "stamp": "Parcours : uniquement politique.",
+        "l": [
+          {
+            "d": "lisant la déclaration",
+            "s": "L’inégalité extrême n’est pas une loi de la nature. La valeur du travail doit être partagée équitablement entre les travailleurs qui génèrent la richesse.",
+            "log": ["source = annonce ICRICT 18 nov. 2026", "orateur = ancien président"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Redis-le. Lentement. Qui, exactement, a généré la richesse désormais proposée à la redistribution ?",
+            "log": ["emplois_secteur_privé = 0", "diplôme_professionnel = incomplet"],
+            "h": 1300
+          },
+          {
+            "d": "face caméra",
+            "m": "flat",
+            "s": "Politique étudiante. Député. Président. Allocation à vie à quarante ans. Le dossier est public. La question reste ouverte.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "L’audit moral",
+        "hook": "Grande rhétorique. Zéro travail marchand.",
+        "next": "Ensuite : récit contre réalité.",
+        "stamp": "Résultat de l’audit : incohérence.",
+        "l": [
+          {
+            "d": "tenant le CV",
+            "s": "Colonne de gauche : les riches doivent payer les impôts correspondants. Colonne de droite : British School, droit inachevé, politique à plein temps dès le début de la vingtaine.",
+            "log": ["parcours = dirigeant_étudiant → député → président", "historique_de_travail_marchand = aucun"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "L’audit ne demande pas si l’idée fiscale est bonne. Il demande si l’auditeur a vécu la norme qu’il impose désormais.",
+            "log": ["allocation_viagère = oui", "âge_à_la_sortie = 40"],
+            "h": 1400
+          },
+          {
+            "d": "impassible",
+            "m": "flat",
+            "s": "La cohérence est le seul critère appliqué. Les chiffres sont publics. Le silence autour d’eux, voilà la donnée.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Récit vs réalité",
+        "hook": "Histoire préférée. Histoire documentée.",
+        "next": "Ensuite : le miroir de la responsabilité.",
+        "stamp": "Statut de la contradiction : non résolu.",
+        "l": [
+          {
+            "d": "écran divisé",
+            "s": "Piste du récit : je parle pour les producteurs. Piste de la réalité : consommateur à vie du salaire politique. Père à l’ENAP. École privée. Diplôme incomplet.",
+            "log": ["histoire_préférée = voix des travailleurs", "histoire_documentée = système politique seulement"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "L’annonce de la commission répète la phrase sur les travailleurs. Le dossier biographique ne contient pas un seul emploi dans le secteur privé.",
+            "log": ["adhésion_icrict = 18 nov. 2026", "secteur_privé = 0"],
+            "h": 1300
+          },
+          {
+            "d": "à voix basse",
+            "m": "flat",
+            "s": "Les deux affirmations peuvent coexister. Une seule est l’histoire préférée. L’autre est le dossier.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Le miroir de la responsabilité",
+        "hook": "Accepteriez-vous le même examen ?",
+        "next": "Ensuite : le cycle complet de protection.",
+        "stamp": "Test de cohérence : échec.",
+        "l": [
+          {
+            "d": "tenant le miroir",
+            "s": "Accepteriez-vous le même examen sur qui génère de la valeur, que vous exigez des autres ?",
+            "log": ["principe = les travailleurs génèrent la richesse", "sujet = l’orateur"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "L’allocation à vie apparaît tandis que l’orateur continue de parler de partager la richesse que génèrent les travailleurs. Le montant est public au titre du estatuto de expresidentes.",
+            "log": ["allocation = à vie", "âge_de_départ = 40"],
+            "h": 1400
+          },
+          {
+            "d": "face caméra",
+            "m": "flat",
+            "s": "La question suivante est simple. Le principe s’applique-t-il quand le sujet est l’orateur ?",
+            "h": 1000
+          }
+        ]
+      },
+      {
+        "n": "Cycle de protection du récit",
+        "hook": "Sept étapes. Une annonce.",
+        "next": "Conservez le dossier.",
+        "stamp": "Le cycle est observable.",
+        "l": [
+          {
+            "d": "calme",
+            "m": "calm",
+            "s": "Construction identitaire : je suis celui qui parle pour les travailleurs. Établissement narratif : la vidéo ICRICT. Renforcement social : les citations de bienvenue.",
+            "log": ["étapes_01_03 = identité + récit + renforcement"],
+            "h": 1400
+          },
+          {
+            "s": "Contradiction : le dossier biographique. Réponse défensive : silence ou recadrage. Pression sociale : étiquetage des critiques. Restauration narrative : l’image préférée est réaffirmée.",
+            "log": ["étapes_04_07 = contradiction → restauration"],
+            "h": 1300
+          },
+          {
+            "d": "léger sourire",
+            "s": "Le cycle est observable. La question est de savoir s’il peut se fermer sans que la contradiction soit traitée. Gardez les dates. Gardez les déclarations. Laissez parler le dossier.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "it": {
+    "title": "I lavoratori generano la ricchezza",
+    "sub": "Volume I · Cinque reel · Una commissione · Un assegno vitalizio.<br>Premi play.",
+    "observer": "L’osservatore",
+    "recordBadge": "IL REGISTRO",
+    "pause": "Pausa",
+    "resume": "Riprendi",
+    "replay": "Ripeti",
+    "playAll": "Riproduci tutti e cinque",
+    "fine": "Tutti i fatti biografici e istituzionali provengono da registri pubblici: frequenza della British School, laurea in legge incompleta, percorso politico a tempo pieno dalla leadership studentesca, assegno vitalizio per ex presidenti secondo la legge cilena e annuncio ICRICT del 18 novembre 2026. Il quadro dell’architettura dell’ipocrisia privilegia il comportamento pubblico osservabile e i registri verificabili. L’osservazione di schemi non è prova di intenzione.",
+    "reels": [
+      {
+        "n": "Dillo ancora. Lentamente.",
+        "hook": "I lavoratori generano la ricchezza.",
+        "next": "Poi: l’audit morale.",
+        "stamp": "Percorso: solo politica.",
+        "l": [
+          {
+            "d": "legge la dichiarazione",
+            "s": "La disuguaglianza estrema non è una legge di natura. Il valore del lavoro deve essere condiviso equamente tra i lavoratori che generano la ricchezza.",
+            "log": ["fonte = annuncio ICRICT 18 nov. 2026", "oratore = ex presidente"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Dillo ancora. Lentamente. Chi, esattamente, ha generato la ricchezza ora proposta per la redistribuzione?",
+            "log": ["posti_settore_privato = 0", "titolo_professionale = incompleto"],
+            "h": 1300
+          },
+          {
+            "d": "verso la camera",
+            "m": "flat",
+            "s": "Politica studentesca. Deputato. Presidente. Assegno vitalizio a quaranta anni. Il registro è pubblico. La domanda resta aperta.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "L’audit morale",
+        "hook": "Grande retorica. Zero lavoro di mercato.",
+        "next": "Poi: racconto contro realtà.",
+        "stamp": "Esito dell’audit: incoerenza.",
+        "l": [
+          {
+            "d": "tiene il CV",
+            "s": "Colonna sinistra: i ricchi devono pagare le tasse corrispondenti. Colonna destra: British School, legge incompleta, politica a tempo pieno dai primi vent’anni.",
+            "log": ["carriera = leader_studentesco → deputato → presidente", "storia_di_lavoro_di_mercato = nessuna"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "L’audit non chiede se l’idea fiscale sia buona. Chiede se l’auditor abbia vissuto lo standard che ora impone.",
+            "log": ["assegno_vitalizio = sì", "età_alla_uscita = 40"],
+            "h": 1400
+          },
+          {
+            "d": "impassibile",
+            "m": "flat",
+            "s": "La coerenza è l’unico test applicato. I numeri sono pubblici. Il silenzio attorno a essi è il dato.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Racconto vs realtà",
+        "hook": "Storia preferita. Storia documentata.",
+        "next": "Poi: lo specchio della responsabilità.",
+        "stamp": "Stato della contraddizione: irrisolto.",
+        "l": [
+          {
+            "d": "schermo diviso",
+            "s": "Traccia del racconto: parlo per i produttori. Traccia della realtà: consumatore a vita del salario politico. Padre all’ENAP. Scuola privata. Titolo incompleto.",
+            "log": ["storia_preferita = voce dei lavoratori", "storia_documentata = solo sistema politico"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "L’annuncio della commissione ripete la frase sui lavoratori. Il fascicolo biografico non contiene un solo impiego nel settore privato.",
+            "log": ["adesione_icrict = 18 nov. 2026", "settore_privato = 0"],
+            "h": 1300
+          },
+          {
+            "d": "sottovoce",
+            "m": "flat",
+            "s": "Entrambe le affermazioni possono coesistere. Solo una è la storia preferita. L’altra è il registro.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Lo specchio della responsabilità",
+        "hook": "Accetteresti lo stesso esame?",
+        "next": "Poi: il ciclo completo di protezione.",
+        "stamp": "Verifica di coerenza: fallita.",
+        "l": [
+          {
+            "d": "tiene lo specchio",
+            "s": "Accetteresti lo stesso esame su chi genera valore, che pretendi dagli altri?",
+            "log": ["principio = i lavoratori generano la ricchezza", "soggetto = l’oratore"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "L’assegno vitalizio compare mentre l’oratore continua a parlare di condividere la ricchezza che i lavoratori generano. La cifra è pubblica secondo l’estatuto de expresidentes.",
+            "log": ["assegno = vitalizio", "età_iniziale = 40"],
+            "h": 1400
+          },
+          {
+            "d": "verso la camera",
+            "m": "flat",
+            "s": "La domanda successiva è semplice. Il principio vale quando il soggetto è l’oratore?",
+            "h": 1000
+          }
+        ]
+      },
+      {
+        "n": "Ciclo di protezione del racconto",
+        "hook": "Sette fasi. Un annuncio.",
+        "next": "Conserva il registro.",
+        "stamp": "Il ciclo è osservabile.",
+        "l": [
+          {
+            "d": "calmo",
+            "m": "calm",
+            "s": "Costruzione dell’identità: sono io che parlo per i lavoratori. Affermazione narrativa: il video ICRICT. Rinforzo sociale: le citazioni di benvenuto.",
+            "log": ["fasi_01_03 = identità + racconto + rinforzo"],
+            "h": 1400
+          },
+          {
+            "s": "Contraddizione: il fascicolo biografico. Risposta difensiva: silenzio o riformulazione. Pressione sociale: etichettare i critici. Restaurazione narrativa: l’immagine preferita viene riaffermata.",
+            "log": ["fasi_04_07 = contraddizione → restaurazione"],
+            "h": 1300
+          },
+          {
+            "d": "lieve sorriso",
+            "s": "Il ciclo è osservabile. La domanda è se gli sia consentito chiudersi senza che la contraddizione riceva risposta. Conserva le date. Conserva le dichiarazioni. Lascia parlare il registro.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "pl": {
+    "title": "Robotnicy tworzą bogactwo",
+    "sub": "Tom I · Pięć rolek · Jedna komisja · Jedno dożywotnie uposażenie.<br>Naciśnij play.",
+    "observer": "Obserwator",
+    "recordBadge": "AKTA",
+    "pause": "Pauza",
+    "resume": "Wznów",
+    "replay": "Powtórz",
+    "playAll": "Odtwórz wszystkie pięć",
+    "fine": "Wszystkie fakty biograficzne i instytucjonalne pochodzą z publicznych rejestrów: nauka w British School, nieukończone studia prawnicze, pełnoetatowa kariera polityczna od przywództwa studenckiego, dożywotnie uposażenie byłych prezydentów na mocy prawa chilijskiego oraz ogłoszenie ICRICT z 18 listopada 2026 r. Ramy architektury hipokryzji preferują obserwowalne zachowania publiczne i weryfikowalne akta. Obserwacja wzorca nie jest dowodem intencji.",
+    "reels": [
+      {
+        "n": "Powiedz to jeszcze raz. Powoli.",
+        "hook": "Robotnicy tworzą bogactwo.",
+        "next": "Dalej: audyt moralny.",
+        "stamp": "Ścieżka kariery: tylko polityka.",
+        "l": [
+          {
+            "d": "czyta oświadczenie",
+            "s": "Skrajna nierówność nie jest prawem natury. Wartość pracy musi być sprawiedliwie dzielona między robotników, którzy tworzą bogactwo.",
+            "log": ["źródło = ogłoszenie ICRICT 18 lis. 2026", "mówca = były prezydent"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Powiedz to jeszcze raz. Powoli. Kto dokładnie stworzył bogactwo, które teraz proponuje się redystrybuować?",
+            "log": ["miejsca_pracy_w_sektorze_prywatnym = 0", "dyplom_zawodowy = niepełny"],
+            "h": 1300
+          },
+          {
+            "d": "do kamery",
+            "m": "flat",
+            "s": "Polityka studencka. Deputowany. Prezydent. Dożywotnie uposażenie w wieku czterdziestu lat. Akta są publiczne. Pytanie pozostaje otwarte.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Audyt moralny",
+        "hook": "Wysoka retoryka. Zero pracy rynkowej.",
+        "next": "Dalej: narracja kontra rzeczywistość.",
+        "stamp": "Wynik audytu: niespójność.",
+        "l": [
+          {
+            "d": "trzyma CV",
+            "s": "Lewa kolumna: bogaci muszą płacić odpowiednie podatki. Prawa kolumna: British School, nieukończone prawo, pełnoetatowa polityka od początku dwudziestki.",
+            "log": ["kariera = lider_studencki → deputowany → prezydent", "historia_pracy_rynkowej = brak"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Audyt nie pyta, czy pomysł podatkowy jest dobry. Pyta, czy audytor żył standardem, który teraz egzekwuje.",
+            "log": ["dożywotnie_uposażenie = tak", "wiek_przy_wyjściu = 40"],
+            "h": 1400
+          },
+          {
+            "d": "z kamienną twarzą",
+            "m": "flat",
+            "s": "Spójność to jedyny stosowany test. Liczby są publiczne. Cisza wokół nich jest danymi.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Narracja vs rzeczywistość",
+        "hook": "Preferowana historia. Udokumentowana historia.",
+        "next": "Dalej: lustro odpowiedzialności.",
+        "stamp": "Status sprzeczności: nierozwiązany.",
+        "l": [
+          {
+            "d": "dzielony ekran",
+            "s": "Ścieżka narracji: mówię za producentów. Ścieżka rzeczywistości: dożywotni konsument politycznej pensji. Ojciec w ENAP. Prywatna szkoła. Nieukończony dyplom.",
+            "log": ["preferowana_historia = głos robotników", "udokumentowana_historia = tylko system polityczny"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Ogłoszenie komisji powtarza frazę o robotnikach. Akta biograficzne nie zawierają ani jednej pracy w sektorze prywatnym.",
+            "log": ["dołączenie_do_icrict = 18 lis. 2026", "sektor_prywatny = 0"],
+            "h": 1300
+          },
+          {
+            "d": "cicho",
+            "m": "flat",
+            "s": "Oba stwierdzenia mogą współistnieć. Tylko jedno z nich jest preferowaną historią. Drugie jest zapisem.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Lustro odpowiedzialności",
+        "hook": "Czy zaakceptowałbyś taką samą kontrolę?",
+        "next": "Dalej: pełny cykl ochronny.",
+        "stamp": "Test spójności: niezaliczony.",
+        "l": [
+          {
+            "d": "trzyma lustro",
+            "s": "Czy zaakceptowałbyś taką samą kontrolę tego, kto tworzy wartość, jakiej wymagasz od innych?",
+            "log": ["zasada = robotnicy tworzą bogactwo", "podmiot = mówca"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Dożywotnie uposażenie pojawia się, gdy mówca nadal mówi o dzieleniu bogactwa tworzonego przez robotników. Kwota jest publiczna na mocy estatuto de expresidentes.",
+            "log": ["uposażenie = dożywotnie", "wiek_początkowy = 40"],
+            "h": 1400
+          },
+          {
+            "d": "do kamery",
+            "m": "flat",
+            "s": "Następne pytanie jest proste. Czy zasada obowiązuje, gdy podmiotem jest mówca?",
+            "h": 1000
+          }
+        ]
+      },
+      {
+        "n": "Cykl ochrony narracji",
+        "hook": "Siedem etapów. Jedno ogłoszenie.",
+        "next": "Zachowaj akta.",
+        "stamp": "Cykl jest obserwowalny.",
+        "l": [
+          {
+            "d": "spokojnie",
+            "m": "calm",
+            "s": "Konstrukcja tożsamości: to ja mówię za robotników. Ustanowienie narracji: wideo ICRICT. Wzmocnienie społeczne: cytaty powitalne.",
+            "log": ["etapy_01_03 = tożsamość + narracja + wzmocnienie"],
+            "h": 1400
+          },
+          {
+            "s": "Sprzeczność: akta biograficzne. Reakcja obronna: cisza lub przeformułowanie. Presja społeczna: etykietowanie krytyków. Przywrócenie narracji: preferowany obraz zostaje potwierdzony.",
+            "log": ["etapy_04_07 = sprzeczność → przywrócenie"],
+            "h": 1300
+          },
+          {
+            "d": "lekki uśmiech",
+            "s": "Cykl jest obserwowalny. Pytanie, czy wolno mu się zamknąć, zanim sprzeczność zostanie wyjaśniona. Zachowaj daty. Zachowaj oświadczenia. Pozwól mówić aktom.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "pt-BR": {
+    "title": "Os trabalhadores geram a riqueza",
+    "sub": "Volume I · Cinco reels · Uma comissão · Um auxílio vitalício.<br>Aperte play.",
+    "observer": "O observador",
+    "recordBadge": "O REGISTRO",
+    "pause": "Pausar",
+    "resume": "Retomar",
+    "replay": "Repetir",
+    "playAll": "Reproduzir os cinco",
+    "fine": "Todos os fatos biográficos e institucionais vêm de registros públicos: frequência à British School, curso de direito incompleto, trajetória política em tempo integral desde a liderança estudantil, auxílio vitalício de ex-presidentes pela lei chilena e o anúncio do ICRICT de 18 de novembro de 2026. O quadro da arquitetura da hipocrisia privilegia comportamento público observável e registros verificáveis. A observação de padrões não é prova de intenção.",
+    "reels": [
+      {
+        "n": "Diga de novo. Devagar.",
+        "hook": "Os trabalhadores geram a riqueza.",
+        "next": "A seguir: a auditoria moral.",
+        "stamp": "Trajetória: só política.",
+        "l": [
+          {
+            "d": "lendo a declaração",
+            "s": "A desigualdade extrema não é uma lei da natureza. O valor do trabalho deve ser dividido com justiça entre os trabalhadores que geram a riqueza.",
+            "log": ["fonte = anúncio do ICRICT 18 nov. 2026", "orador = ex-presidente"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Diga de novo. Devagar. Quem, exatamente, gerou a riqueza agora proposta para redistribuição?",
+            "log": ["empregos_setor_privado = 0", "diploma_profissional = incompleto"],
+            "h": 1300
+          },
+          {
+            "d": "para a câmera",
+            "m": "flat",
+            "s": "Política estudantil. Deputado. Presidente. Auxílio vitalício aos quarenta. O registro é público. A pergunta segue em aberto.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "A auditoria moral",
+        "hook": "Retórica alta. Zero trabalho de mercado.",
+        "next": "A seguir: narrativa versus realidade.",
+        "stamp": "Resultado da auditoria: incoerência.",
+        "l": [
+          {
+            "d": "segurando o CV",
+            "s": "Coluna da esquerda: os ricos devem pagar os impostos correspondentes. Coluna da direita: British School, direito incompleto, política em tempo integral desde o início dos vinte.",
+            "log": ["carreira = líder_estudantil → deputado → presidente", "histórico_de_trabalho_de_mercado = nenhum"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "A auditoria não pergunta se a ideia tributária é boa. Pergunta se o auditor viveu o padrão que agora impõe.",
+            "log": ["auxílio_vitalício = sim", "idade_na_saída = 40"],
+            "h": 1400
+          },
+          {
+            "d": "impassível",
+            "m": "flat",
+            "s": "Coerência é o único teste aplicado. Os números são públicos. O silêncio em torno deles são os dados.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Narrativa vs realidade",
+        "hook": "História preferida. História documentada.",
+        "next": "A seguir: o espelho da responsabilização.",
+        "stamp": "Status da contradição: não resolvido.",
+        "l": [
+          {
+            "d": "tela dividida",
+            "s": "Trilha da narrativa: falo pelos produtores. Trilha da realidade: consumidor vitalício do salário político. Pai na ENAP. Escola privada. Diploma incompleto.",
+            "log": ["história_preferida = voz dos trabalhadores", "história_documentada = apenas sistema político"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "O anúncio da comissão repete a frase sobre os trabalhadores. O arquivo biográfico não contém um único emprego no setor privado.",
+            "log": ["entrada_no_icrict = 18 nov. 2026", "setor_privado = 0"],
+            "h": 1300
+          },
+          {
+            "d": "em voz baixa",
+            "m": "flat",
+            "s": "As duas afirmações podem coexistir. Apenas uma delas é a história preferida. A outra é o registro.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "O espelho da responsabilização",
+        "hook": "Você aceitaria o mesmo escrutínio?",
+        "next": "A seguir: o ciclo completo de proteção.",
+        "stamp": "Checagem de coerência: falhou.",
+        "l": [
+          {
+            "d": "segurando o espelho",
+            "s": "Você aceitaria o mesmo escrutínio sobre quem gera valor, que exige dos outros?",
+            "log": ["princípio = os trabalhadores geram a riqueza", "sujeito = o orador"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "O auxílio vitalício aparece enquanto o orador continua falando de dividir a riqueza que os trabalhadores geram. O valor é público pelo estatuto de expresidentes.",
+            "log": ["auxílio = vitalício", "idade_inicial = 40"],
+            "h": 1400
+          },
+          {
+            "d": "para a câmera",
+            "m": "flat",
+            "s": "A próxima pergunta é simples. O princípio se aplica quando o sujeito é o orador?",
+            "h": 1000
+          }
+        ]
+      },
+      {
+        "n": "Ciclo de proteção da narrativa",
+        "hook": "Sete etapas. Um anúncio.",
+        "next": "Guarde o registro.",
+        "stamp": "O ciclo é observável.",
+        "l": [
+          {
+            "d": "calmo",
+            "m": "calm",
+            "s": "Construção de identidade: eu sou quem fala pelos trabalhadores. Estabelecimento narrativo: o vídeo do ICRICT. Reforço social: as citações de boas-vindas.",
+            "log": ["etapas_01_03 = identidade + narrativa + reforço"],
+            "h": 1400
+          },
+          {
+            "s": "Contradição: o arquivo biográfico. Resposta defensiva: silêncio ou reformulação. Pressão social: rotular críticos. Restauração narrativa: a imagem preferida é reafirmada.",
+            "log": ["etapas_04_07 = contradição → restauração"],
+            "h": 1300
+          },
+          {
+            "d": "sorriso leve",
+            "s": "O ciclo é observável. A pergunta é se ele pode se fechar sem que a contradição seja respondida. Guarde as datas. Guarde as declarações. Deixe o registro falar.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "sr": {
+    "title": "Радници стварају богатство",
+    "sub": "Том I · Пет релова · Једна комисија · Једна доживотна накнада.<br>Притисни play.",
+    "observer": "Посматрач",
+    "recordBadge": "ЗАПИС",
+    "pause": "Пауза",
+    "resume": "Настави",
+    "replay": "Понови",
+    "playAll": "Пусти свих пет",
+    "fine": "Све биографске и институционалне чињенице потичу из јавних записа: похађање British School, непотпуна диплома права, пуним радним временом политичка каријера од студентског вођства, доживотна накнада за бивше председнике по чилеанском праву и најава ICRICT од 18. новембра 2026. Оквир архитектуре лицемерја даје предност видљивом јавном понашању и проверљивим записима. Посматрање обрасца није доказ намере.",
+    "reels": [
+      {
+        "n": "Реци то поново. Полако.",
+        "hook": "Радници стварају богатство.",
+        "next": "Следеће: морална ревизија.",
+        "stamp": "Пут каријере: само политика.",
+        "l": [
+          {
+            "d": "чита изјаву",
+            "s": "Екстремна неједнакост није закон природе. Вредност рада мора се праведно делити међу радницима који стварају богатство.",
+            "log": ["извор = најава ICRICT 18. нов. 2026.", "говорник = бивши председник"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Реци то поново. Полако. Ко је, тачно, створио богатство које се сада предлаже за прерасподелу?",
+            "log": ["послови_у_приватном_сектору = 0", "стручна_диплома = непотпуна"],
+            "h": 1300
+          },
+          {
+            "d": "у камеру",
+            "m": "flat",
+            "s": "Студентска политика. Посланик. Председник. Доживотна накнада са четрдесет. Запис је јаван. Питање остаје отворено.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Морална ревизија",
+        "hook": "Висока реторика. Нула тржишног рада.",
+        "next": "Следеће: наратив против стварности.",
+        "stamp": "Резултат ревизије: недоследност.",
+        "l": [
+          {
+            "d": "држи CV",
+            "s": "Лева колона: богати морају плаћати одговарајуће порезе. Десна колона: British School, незавршено право, политика пуним радним временом од раних двадесетих.",
+            "log": ["каријера = студентски_лидер → посланик → председник", "историја_тржишног_рада = нема"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Ревизија не пита да ли је пореска идеја добра. Пита да ли је ревизор живео стандард који сада намеће.",
+            "log": ["доживотна_накнада = да", "узраст_при_изласку = 40"],
+            "h": 1400
+          },
+          {
+            "d": "без израза",
+            "m": "flat",
+            "s": "Доследност је једини примењени тест. Бројеви су јавни. Тишина око њих су подаци.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Наратив против стварности",
+        "hook": "Пожељна прича. Документована историја.",
+        "next": "Следеће: огледало одговорности.",
+        "stamp": "Статус противречности: нерешен.",
+        "l": [
+          {
+            "d": "подељен екран",
+            "s": "Наративна стаза: говорим за произвођаче. Стаза стварности: доживотни корисник политичке плате. Отац у ENAP-у. Приватна школа. Непотпуна диплома.",
+            "log": ["пожељна_прича = глас радника", "документована_историја = само политички систем"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Најава комисије понавља реченицу о радницима. Биографски досије не садржи ниједан посао у приватном сектору.",
+            "log": ["придруживање_icrict = 18. нов. 2026.", "приватни_сектор = 0"],
+            "h": 1300
+          },
+          {
+            "d": "тихо",
+            "m": "flat",
+            "s": "Обе тврдње могу стајати једна поред друге. Само једна од њих је пожељна прича. Друга је запис.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Огледало одговорности",
+        "hook": "Да ли би прихватио исти преглед?",
+        "next": "Следеће: пуни циклус заштите.",
+        "stamp": "Провера доследности: неуспела.",
+        "l": [
+          {
+            "d": "држи огледало",
+            "s": "Да ли би прихватио исти преглед онога ко ствара вредност, који захтеваш од других?",
+            "log": ["принцип = радници стварају богатство", "субјект = говорник"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Доживотна накнада се појављује док говорник наставља да говори о дељењу богатства које стварају радници. Износ је јаван по estatuto de expresidentes.",
+            "log": ["накнада = доживотна", "почетни_узраст = 40"],
+            "h": 1400
+          },
+          {
+            "d": "у камеру",
+            "m": "flat",
+            "s": "Следеће питање је једноставно. Да ли принцип важи када је субјект говорник?",
+            "h": 1000
+          }
+        ]
+      },
+      {
+        "n": "Циклус заштите наратива",
+        "hook": "Седам фаза. Једна најава.",
+        "next": "Сачувај запис.",
+        "stamp": "Циклус је видљив.",
+        "l": [
+          {
+            "d": "мирно",
+            "m": "calm",
+            "s": "Конструкција идентитета: ја сам онај који говори за раднике. Успостављање наратива: ICRICT видео. Друштвено појачавање: цитати добродошлице.",
+            "log": ["фазе_01_03 = идентитет + наратив + појачавање"],
+            "h": 1400
+          },
+          {
+            "s": "Противречност: биографски досије. Одбрамбени одговор: тишина или преоквиривање. Друштвени притисак: означавање критичара. Обнова наратива: пожељна слика се поново тврди.",
+            "log": ["фазе_04_07 = противречност → обнова"],
+            "h": 1300
+          },
+          {
+            "d": "благи осмех",
+            "s": "Циклус је видљив. Питање је да ли му је дозвољено да се затвори а да противречност не буде одговорена. Сачувај датуме. Сачувај изјаве. Пусти запис да говори.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  },
+  "la": {
+    "title": "Operarii divitias gignunt",
+    "sub": "Volumen I · Quinque partes · Unum mandatum · Unum subsidium perpetuum.<br>Preme ludere.",
+    "observer": "Observator",
+    "recordBadge": "TABULA",
+    "pause": "Pausa",
+    "resume": "Perge",
+    "replay": "Iterum",
+    "playAll": "Omnes quinque ludere",
+    "fine": "Omnia facta biographica et institutionis ex tabulis publicis petita sunt: schola Britannica, studium iuris imperfectum, cursus politicus plenus ab ductu studentium, subsidium perpetuum pro praesidentibus superioribus lege Chilensi, et nuntius ICRICT die 18 Novembris 2026. Forma architecturae hypocrisis anteponit mores publicos observabiles et tabulas probabiles. Observatio exempli non est probatio propositi.",
+    "reels": [
+      {
+        "n": "Dic iterum. Lente.",
+        "hook": "Operarii divitias gignunt.",
+        "next": "Deinde: auditio moralis.",
+        "stamp": "Via vitae: politica sola.",
+        "l": [
+          {
+            "d": "sententiam legit",
+            "s": "Inaequalitas extrema non est lex naturae. Valor laboris inter operarios qui divitias gignunt aeque dividendus est.",
+            "log": ["fons = nuntius ICRICT 18 Nov 2026", "orator = praeses superior"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Dic iterum. Lente. Quis, exacte, divitias gignit quas nunc ad redistributionem proponis?",
+            "log": ["opera_in_sectore_privato = 0", "diploma_professionale = imperfectum"],
+            "h": 1300
+          },
+          {
+            "d": "ad cameram",
+            "m": "flat",
+            "s": "Politica studentium. Legatus. Praeses. Subsidium perpetuum quadragesimo anno. Tabula publica est. Quaestio aperta manet.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Auditio moralis",
+        "hook": "Rhetorica magna. Labor mercatus nullus.",
+        "next": "Deinde: narratio contra rem.",
+        "stamp": "Eventus auditionis: inconstantia.",
+        "l": [
+          {
+            "d": "curriculum tenet",
+            "s": "Columna sinistra: divites tributa correspondentia pendere debent. Columna dextra: schola Britannica, ius imperfectum, politica plena ab initio viginti annorum.",
+            "log": ["cursus = dux_studentium → legatus → praeses", "historia_laboris_mercatus = nulla"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Auditio non quaerit num idea tributi bona sit. Quaerit num auditor normam vixerit quam nunc imponit.",
+            "log": ["subsidium_perpetuum = ita", "aetas_exitus = 40"],
+            "h": 1400
+          },
+          {
+            "d": "vultu immoto",
+            "m": "flat",
+            "s": "Constantia solum examen adhibitum est. Numeri publici sunt. Silentium circa eos data sunt.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Narratio contra rem",
+        "hook": "Fabula praeferenda. Historia documentata.",
+        "next": "Deinde: speculum rationis reddendae.",
+        "stamp": "Status contradictionis: non solutus.",
+        "l": [
+          {
+            "d": "screen divisum",
+            "s": "Via narrationis: pro produceribus loquor. Via rei: perpetuus consumptor mercedis politicae. Pater apud ENAP. Schola privata. Diploma imperfectum.",
+            "log": ["fabula_praeferenda = vox operariorum", "historia_documentata = systema politicum solum"],
+            "h": 1400
+          },
+          {
+            "m": "up",
+            "s": "Nuntius commissionis sententiam de operariis repetit. Fasciculus biographicus nullum opus in sectore privato continet.",
+            "log": ["aditus_icrict = 18 Nov 2026", "sector_privatus = 0"],
+            "h": 1300
+          },
+          {
+            "d": "submisse",
+            "m": "flat",
+            "s": "Ambae sententiae simul stare possunt. Sola una fabula praeferenda est. Altera tabula est.",
+            "h": 1100
+          }
+        ]
+      },
+      {
+        "n": "Speculum rationis reddendae",
+        "hook": "Acciperesne idem examen?",
+        "next": "Deinde: cyclus protectionis plenus.",
+        "stamp": "Examen constantiae: deficit.",
+        "l": [
+          {
+            "d": "speculum tenet",
+            "s": "Acciperesne idem examen eius qui valorem gignit, quod ab aliis postulas?",
+            "log": ["principium = operarii divitias gignunt", "subiectum = orator"],
+            "h": 1300
+          },
+          {
+            "m": "up",
+            "s": "Subsidium perpetuum apparet dum orator de dividendis divitiis quas operarii gignunt loqui pergit. Summa publica est secundum estatuto de expresidentes.",
+            "log": ["subsidium = perpetuum", "aetas_initii = 40"],
+            "h": 1400
+          },
+          {
+            "d": "ad cameram",
+            "m": "flat",
+            "s": "Sequens quaestio simplex est. Valetne principium cum subiectum est orator?",
+            "h": 1000
+          }
+        ]
+      },
+      {
+        "n": "Cyclus protectionis narrationis",
+        "hook": "Septem gradus. Unus nuntius.",
+        "next": "Serva tabulam.",
+        "stamp": "Cyclus observabilis est.",
+        "l": [
+          {
+            "d": "tranquille",
+            "m": "calm",
+            "s": "Constructio identitatis: ego sum qui pro operariis loquitur. Institutio narrationis: video ICRICT. Confirmatio socialis: citationes salutationis.",
+            "log": ["gradus_01_03 = identitas + narratio + confirmatio"],
+            "h": 1400
+          },
+          {
+            "s": "Contradictio: tabula biographica. Responsio defensiva: silentium vel reformulatio. Pressio socialis: notatio criticorum. Restauratio narrationis: imago praeferenda iterum affirmatur.",
+            "log": ["gradus_04_07 = contradictio → restauratio"],
+            "h": 1300
+          },
+          {
+            "d": "subrisus parvus",
+            "s": "Cyclus observabilis est. Quaeritur num claudi liceat antequam contradictioni respondeatur. Serva dies. Serva sententias. Sine tabulam loqui.",
+            "h": 1100
+          }
+        ]
+      }
+    ]
+  }
+}
